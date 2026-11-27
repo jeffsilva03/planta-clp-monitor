@@ -1,0 +1,3714 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="19.01" TargetName="SENAI" TargetType="Controller" ContainsContext="false" Owner="Aluno, Aluno" ExportDate="Fri Nov 13 20:06:43 2026" ExportOptions="DecoratedData ForceProtectedEncoding AllProjDocTrans">
+<Controller Use="Target" Name="SENAI" ProcessorType="1769-L32E" MajorRev="19" MinorRev="15" TimeSlice="20" ShareUnusedTimeSlice="1" ProjectCreationDate="Thu Sep 17 20:04:42 2026" LastModifiedDate="Fri Oct 09 22:00:09 2026" SFCExecutionControl="CurrentActive" SFCRestartPosition="MostRecent"
+ SFCLastScan="DontScan" ProjectSN="16#405c_3dcb" MatchProjectToController="false" CanUseRPIFromProducer="false" InhibitAutomaticFirmwareUpdate="0">
+<RedundancyInfo Enabled="false" KeepTestEditsOnSwitchOver="false" IOMemoryPadPercentage="90" DataTablePadPercentage="50"/>
+<Security Code="0"/>
+<SafetyInfo/>
+<DataTypes/>
+<Modules>
+<Module Name="Controller" CatalogNumber="1769-L32E" Vendor="1" ProductType="14" ProductCode="77" Major="19" Minor="15" ParentModule="Controller" ParentModPortId="1" Inhibited="false" MajorFault="true"
+>
+<EKey State="ExactMatch"/>
+<Ports>
+<Port Id="1" Address="0" Type="CompactLogixL32EController" Upstream="false">
+<Bus/>
+</Port>
+</Ports>
+</Module>
+<Module Name="LocalENB" CatalogNumber="1769-L32E Ethernet Port" Vendor="1" ProductType="12" ProductCode="158" Major="19" Minor="11" ParentModule="Controller" ParentModPortId="1" Inhibited="false" MajorFault="false"
+>
+<EKey State="CompatibleModule"/>
+<Ports>
+<Port Id="1" Address="1" Type="CompactLogixL32Ethernet" Upstream="true"/>
+<Port Id="2" Type="Ethernet" Upstream="false">
+<Bus/>
+</Port>
+</Ports>
+</Module>
+<Module Name="Local" CatalogNumber="CompactBus" Vendor="1" ProductType="12" ProductCode="71" Major="19" Minor="11" ParentModule="Controller" ParentModPortId="1" Inhibited="false" MajorFault="true"
+>
+<EKey State="ExactMatch"/>
+<Ports>
+<Port Id="1" Address="0" Type="Compact" Upstream="false">
+<Bus Size="17"/>
+</Port>
+<Port Id="2" Address="3" Type="CompactVirtualAdapter" Upstream="true"/>
+</Ports>
+<Communications CommMethod="805306369">
+<Connections/>
+</Communications>
+<ExtendedProperties>
+<public><ConfigID>901</ConfigID></public></ExtendedProperties>
+</Module>
+<Module CatalogNumber="1769-SDN/A" Vendor="1" ProductType="12" ProductCode="105" Major="1" Minor="1" ParentModule="Local" ParentModPortId="1" Inhibited="false" MajorFault="true">
+<EKey State="CompatibleModule"/>
+<Ports>
+<Port Id="1" Address="1" Type="Compact" Upstream="true"/>
+<Port Id="2" Type="DeviceNet" Upstream="false">
+<Bus/>
+</Port>
+</Ports>
+<Communications CommMethod="536870913" PrimCxnInputSize="496" PrimCxnOutputSize="364">
+<Connections>
+<Connection Name="Standard" RPI="20000" Type="Output" EventID="0" ProgrammaticallySendEventTrigger="false">
+<InputTag>
+<ForceData>00 00 00 00 23 07 0B 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+02 00 00 00 00 00 00 00 00 00 00 00 00 50 00 50 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 50 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 01 00 AC 88 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_SDN_496Bytes:I:0">
+<DataValueMember Name="Fault" DataType="DINT" Radix="Binary" Value="2#0000_0000_0000_0000_0000_0000_0000_0000"/>
+<StructureMember Name="Status" DataType="AB:1769_SDN_Status_Struct:I:0">
+<DataValueMember Name="ScanCounter" DataType="DINT" Radix="Binary" Value="2#0000_0000_0000_1011_0000_0111_0010_0000"/>
+<ArrayMember Name="DeviceFailureRegister" DataType="SINT" Dimensions="8" Radix="Binary">
+<Element Index="[0]" Value="2#0000_0000"/>
+<Element Index="[1]" Value="2#0000_0000"/>
+<Element Index="[2]" Value="2#0000_0000"/>
+<Element Index="[3]" Value="2#0000_0000"/>
+<Element Index="[4]" Value="2#0000_0000"/>
+<Element Index="[5]" Value="2#0000_0000"/>
+<Element Index="[6]" Value="2#0000_0000"/>
+<Element Index="[7]" Value="2#0000_0000"/>
+</ArrayMember>
+<ArrayMember Name="AutoverifyFailureRegister" DataType="SINT" Dimensions="8" Radix="Binary">
+<Element Index="[0]" Value="2#0000_0000"/>
+<Element Index="[1]" Value="2#0000_0000"/>
+<Element Index="[2]" Value="2#0000_0000"/>
+<Element Index="[3]" Value="2#0000_0000"/>
+<Element Index="[4]" Value="2#0000_0000"/>
+<Element Index="[5]" Value="2#0000_0000"/>
+<Element Index="[6]" Value="2#0000_0000"/>
+<Element Index="[7]" Value="2#0000_0000"/>
+</ArrayMember>
+<ArrayMember Name="DeviceIdleRegister" DataType="SINT" Dimensions="8" Radix="Binary">
+<Element Index="[0]" Value="2#0000_0000"/>
+<Element Index="[1]" Value="2#0000_0000"/>
+<Element Index="[2]" Value="2#0000_0000"/>
+<Element Index="[3]" Value="2#0000_0000"/>
+<Element Index="[4]" Value="2#0000_0000"/>
+<Element Index="[5]" Value="2#0000_0000"/>
+<Element Index="[6]" Value="2#0000_0000"/>
+<Element Index="[7]" Value="2#0000_0000"/>
+</ArrayMember>
+<ArrayMember Name="ActiveNodeRegister" DataType="SINT" Dimensions="8" Radix="Binary">
+<Element Index="[0]" Value="2#0000_0010"/>
+<Element Index="[1]" Value="2#0000_0000"/>
+<Element Index="[2]" Value="2#0000_0000"/>
+<Element Index="[3]" Value="2#0000_0000"/>
+<Element Index="[4]" Value="2#0000_0000"/>
+<Element Index="[5]" Value="2#0000_0000"/>
+<Element Index="[6]" Value="2#0000_0000"/>
+<Element Index="[7]" Value="2#0000_0000"/>
+</ArrayMember>
+<ArrayMember Name="StatusDisplay" DataType="SINT" Dimensions="4" Radix="Binary">
+<Element Index="[0]" Value="2#0000_0000"/>
+<Element Index="[1]" Value="2#0000_0000"/>
+<Element Index="[2]" Value="2#0000_0000"/>
+<Element Index="[3]" Value="2#0000_0000"/>
+</ArrayMember>
+<DataValueMember Name="ScannerAddress" DataType="SINT" Radix="Hex" Value="16#00"/>
+<DataValueMember Name="ScannerStatus" DataType="SINT" Radix="Hex" Value="16#50"/>
+<DataValueMember Name="ScrollingDeviceAddress" DataType="SINT" Radix="Hex" Value="16#00"/>
+<DataValueMember Name="ScrollingDeviceStatus" DataType="SINT" Radix="Hex" Value="16#50"/>
+<ArrayMember Name="DeviceStatus" DataType="SINT" Dimensions="64" Radix="Hex">
+<Element Index="[0]" Value="16#50"/>
+<Element Index="[1]" Value="16#00"/>
+<Element Index="[2]" Value="16#00"/>
+<Element Index="[3]" Value="16#00"/>
+<Element Index="[4]" Value="16#00"/>
+<Element Index="[5]" Value="16#00"/>
+<Element Index="[6]" Value="16#00"/>
+<Element Index="[7]" Value="16#00"/>
+<Element Index="[8]" Value="16#00"/>
+<Element Index="[9]" Value="16#00"/>
+<Element Index="[10]" Value="16#00"/>
+<Element Index="[11]" Value="16#00"/>
+<Element Index="[12]" Value="16#00"/>
+<Element Index="[13]" Value="16#00"/>
+<Element Index="[14]" Value="16#00"/>
+<Element Index="[15]" Value="16#00"/>
+<Element Index="[16]" Value="16#00"/>
+<Element Index="[17]" Value="16#00"/>
+<Element Index="[18]" Value="16#00"/>
+<Element Index="[19]" Value="16#00"/>
+<Element Index="[20]" Value="16#00"/>
+<Element Index="[21]" Value="16#00"/>
+<Element Index="[22]" Value="16#00"/>
+<Element Index="[23]" Value="16#00"/>
+<Element Index="[24]" Value="16#00"/>
+<Element Index="[25]" Value="16#00"/>
+<Element Index="[26]" Value="16#00"/>
+<Element Index="[27]" Value="16#00"/>
+<Element Index="[28]" Value="16#00"/>
+<Element Index="[29]" Value="16#00"/>
+<Element Index="[30]" Value="16#00"/>
+<Element Index="[31]" Value="16#00"/>
+<Element Index="[32]" Value="16#00"/>
+<Element Index="[33]" Value="16#00"/>
+<Element Index="[34]" Value="16#00"/>
+<Element Index="[35]" Value="16#00"/>
+<Element Index="[36]" Value="16#00"/>
+<Element Index="[37]" Value="16#00"/>
+<Element Index="[38]" Value="16#00"/>
+<Element Index="[39]" Value="16#00"/>
+<Element Index="[40]" Value="16#00"/>
+<Element Index="[41]" Value="16#00"/>
+<Element Index="[42]" Value="16#00"/>
+<Element Index="[43]" Value="16#00"/>
+<Element Index="[44]" Value="16#00"/>
+<Element Index="[45]" Value="16#00"/>
+<Element Index="[46]" Value="16#00"/>
+<Element Index="[47]" Value="16#00"/>
+<Element Index="[48]" Value="16#00"/>
+<Element Index="[49]" Value="16#00"/>
+<Element Index="[50]" Value="16#00"/>
+<Element Index="[51]" Value="16#00"/>
+<Element Index="[52]" Value="16#00"/>
+<Element Index="[53]" Value="16#00"/>
+<Element Index="[54]" Value="16#00"/>
+<Element Index="[55]" Value="16#00"/>
+<Element Index="[56]" Value="16#00"/>
+<Element Index="[57]" Value="16#00"/>
+<Element Index="[58]" Value="16#00"/>
+<Element Index="[59]" Value="16#00"/>
+<Element Index="[60]" Value="16#00"/>
+<Element Index="[61]" Value="16#00"/>
+<Element Index="[62]" Value="16#00"/>
+<Element Index="[63]" Value="16#00"/>
+</ArrayMember>
+</StructureMember>
+<StructureMember Name="StatusRegister" DataType="AB:1769_SDN_StatusRegister:I:0">
+<DataValueMember Name="Run" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Fault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DisableNetwork" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DeviceFailure" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Autoverify" DataType="BOOL" Value="0"/>
+<DataValueMember Name="CommFailure" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DupNodeFail" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DnetPowerDetect" DataType="BOOL" Value="0"/>
+</StructureMember>
+<ArrayMember Name="Data" DataType="DINT" Dimensions="90" Radix="Decimal">
+<Element Index="[0]" Value="145489921"/>
+<Element Index="[1]" Value="0"/>
+<Element Index="[2]" Value="0"/>
+<Element Index="[3]" Value="0"/>
+<Element Index="[4]" Value="0"/>
+<Element Index="[5]" Value="0"/>
+<Element Index="[6]" Value="0"/>
+<Element Index="[7]" Value="0"/>
+<Element Index="[8]" Value="0"/>
+<Element Index="[9]" Value="0"/>
+<Element Index="[10]" Value="0"/>
+<Element Index="[11]" Value="0"/>
+<Element Index="[12]" Value="0"/>
+<Element Index="[13]" Value="0"/>
+<Element Index="[14]" Value="0"/>
+<Element Index="[15]" Value="0"/>
+<Element Index="[16]" Value="0"/>
+<Element Index="[17]" Value="0"/>
+<Element Index="[18]" Value="0"/>
+<Element Index="[19]" Value="0"/>
+<Element Index="[20]" Value="0"/>
+<Element Index="[21]" Value="0"/>
+<Element Index="[22]" Value="0"/>
+<Element Index="[23]" Value="0"/>
+<Element Index="[24]" Value="0"/>
+<Element Index="[25]" Value="0"/>
+<Element Index="[26]" Value="0"/>
+<Element Index="[27]" Value="0"/>
+<Element Index="[28]" Value="0"/>
+<Element Index="[29]" Value="0"/>
+<Element Index="[30]" Value="0"/>
+<Element Index="[31]" Value="0"/>
+<Element Index="[32]" Value="0"/>
+<Element Index="[33]" Value="0"/>
+<Element Index="[34]" Value="0"/>
+<Element Index="[35]" Value="0"/>
+<Element Index="[36]" Value="0"/>
+<Element Index="[37]" Value="0"/>
+<Element Index="[38]" Value="0"/>
+<Element Index="[39]" Value="0"/>
+<Element Index="[40]" Value="0"/>
+<Element Index="[41]" Value="0"/>
+<Element Index="[42]" Value="0"/>
+<Element Index="[43]" Value="0"/>
+<Element Index="[44]" Value="0"/>
+<Element Index="[45]" Value="0"/>
+<Element Index="[46]" Value="0"/>
+<Element Index="[47]" Value="0"/>
+<Element Index="[48]" Value="0"/>
+<Element Index="[49]" Value="0"/>
+<Element Index="[50]" Value="0"/>
+<Element Index="[51]" Value="0"/>
+<Element Index="[52]" Value="0"/>
+<Element Index="[53]" Value="0"/>
+<Element Index="[54]" Value="0"/>
+<Element Index="[55]" Value="0"/>
+<Element Index="[56]" Value="0"/>
+<Element Index="[57]" Value="0"/>
+<Element Index="[58]" Value="0"/>
+<Element Index="[59]" Value="0"/>
+<Element Index="[60]" Value="0"/>
+<Element Index="[61]" Value="0"/>
+<Element Index="[62]" Value="0"/>
+<Element Index="[63]" Value="0"/>
+<Element Index="[64]" Value="0"/>
+<Element Index="[65]" Value="0"/>
+<Element Index="[66]" Value="0"/>
+<Element Index="[67]" Value="0"/>
+<Element Index="[68]" Value="0"/>
+<Element Index="[69]" Value="0"/>
+<Element Index="[70]" Value="0"/>
+<Element Index="[71]" Value="0"/>
+<Element Index="[72]" Value="0"/>
+<Element Index="[73]" Value="0"/>
+<Element Index="[74]" Value="0"/>
+<Element Index="[75]" Value="0"/>
+<Element Index="[76]" Value="0"/>
+<Element Index="[77]" Value="0"/>
+<Element Index="[78]" Value="0"/>
+<Element Index="[79]" Value="0"/>
+<Element Index="[80]" Value="0"/>
+<Element Index="[81]" Value="0"/>
+<Element Index="[82]" Value="0"/>
+<Element Index="[83]" Value="0"/>
+<Element Index="[84]" Value="0"/>
+<Element Index="[85]" Value="0"/>
+<Element Index="[86]" Value="0"/>
+<Element Index="[87]" Value="0"/>
+<Element Index="[88]" Value="0"/>
+<Element Index="[89]" Value="0"/>
+</ArrayMember>
+</Structure>
+</Data>
+</InputTag>
+<OutputTag>
+<Data>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00</Data>
+<ForceData>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_SDN_364Bytes:O:0">
+<StructureMember Name="CommandRegister" DataType="AB:1769_SDN_CommandRegister:O:0">
+<DataValueMember Name="Run" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Fault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DisableNetwork" DataType="BOOL" Value="0"/>
+<DataValueMember Name="HaltScanner" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Reset" DataType="BOOL" Value="0"/>
+</StructureMember>
+<ArrayMember Name="Data" DataType="DINT" Dimensions="90" Radix="Decimal">
+<Element Index="[0]" Value="0"/>
+<Element Index="[1]" Value="0"/>
+<Element Index="[2]" Value="0"/>
+<Element Index="[3]" Value="0"/>
+<Element Index="[4]" Value="0"/>
+<Element Index="[5]" Value="0"/>
+<Element Index="[6]" Value="0"/>
+<Element Index="[7]" Value="0"/>
+<Element Index="[8]" Value="0"/>
+<Element Index="[9]" Value="0"/>
+<Element Index="[10]" Value="0"/>
+<Element Index="[11]" Value="0"/>
+<Element Index="[12]" Value="0"/>
+<Element Index="[13]" Value="0"/>
+<Element Index="[14]" Value="0"/>
+<Element Index="[15]" Value="0"/>
+<Element Index="[16]" Value="0"/>
+<Element Index="[17]" Value="0"/>
+<Element Index="[18]" Value="0"/>
+<Element Index="[19]" Value="0"/>
+<Element Index="[20]" Value="0"/>
+<Element Index="[21]" Value="0"/>
+<Element Index="[22]" Value="0"/>
+<Element Index="[23]" Value="0"/>
+<Element Index="[24]" Value="0"/>
+<Element Index="[25]" Value="0"/>
+<Element Index="[26]" Value="0"/>
+<Element Index="[27]" Value="0"/>
+<Element Index="[28]" Value="0"/>
+<Element Index="[29]" Value="0"/>
+<Element Index="[30]" Value="0"/>
+<Element Index="[31]" Value="0"/>
+<Element Index="[32]" Value="0"/>
+<Element Index="[33]" Value="0"/>
+<Element Index="[34]" Value="0"/>
+<Element Index="[35]" Value="0"/>
+<Element Index="[36]" Value="0"/>
+<Element Index="[37]" Value="0"/>
+<Element Index="[38]" Value="0"/>
+<Element Index="[39]" Value="0"/>
+<Element Index="[40]" Value="0"/>
+<Element Index="[41]" Value="0"/>
+<Element Index="[42]" Value="0"/>
+<Element Index="[43]" Value="0"/>
+<Element Index="[44]" Value="0"/>
+<Element Index="[45]" Value="0"/>
+<Element Index="[46]" Value="0"/>
+<Element Index="[47]" Value="0"/>
+<Element Index="[48]" Value="0"/>
+<Element Index="[49]" Value="0"/>
+<Element Index="[50]" Value="0"/>
+<Element Index="[51]" Value="0"/>
+<Element Index="[52]" Value="0"/>
+<Element Index="[53]" Value="0"/>
+<Element Index="[54]" Value="0"/>
+<Element Index="[55]" Value="0"/>
+<Element Index="[56]" Value="0"/>
+<Element Index="[57]" Value="0"/>
+<Element Index="[58]" Value="0"/>
+<Element Index="[59]" Value="0"/>
+<Element Index="[60]" Value="0"/>
+<Element Index="[61]" Value="0"/>
+<Element Index="[62]" Value="0"/>
+<Element Index="[63]" Value="0"/>
+<Element Index="[64]" Value="0"/>
+<Element Index="[65]" Value="0"/>
+<Element Index="[66]" Value="0"/>
+<Element Index="[67]" Value="0"/>
+<Element Index="[68]" Value="0"/>
+<Element Index="[69]" Value="0"/>
+<Element Index="[70]" Value="0"/>
+<Element Index="[71]" Value="0"/>
+<Element Index="[72]" Value="0"/>
+<Element Index="[73]" Value="0"/>
+<Element Index="[74]" Value="0"/>
+<Element Index="[75]" Value="0"/>
+<Element Index="[76]" Value="0"/>
+<Element Index="[77]" Value="0"/>
+<Element Index="[78]" Value="0"/>
+<Element Index="[79]" Value="0"/>
+<Element Index="[80]" Value="0"/>
+<Element Index="[81]" Value="0"/>
+<Element Index="[82]" Value="0"/>
+<Element Index="[83]" Value="0"/>
+<Element Index="[84]" Value="0"/>
+<Element Index="[85]" Value="0"/>
+<Element Index="[86]" Value="0"/>
+<Element Index="[87]" Value="0"/>
+<Element Index="[88]" Value="0"/>
+<Element Index="[89]" Value="0"/>
+</ArrayMember>
+</Structure>
+</Data>
+</OutputTag>
+</Connection>
+</Connections>
+</Communications>
+</Module>
+<Module CatalogNumber="1769-IQ16/A" Vendor="1" ProductType="7" ProductCode="67" Major="1" Minor="1" ParentModule="Local" ParentModPortId="1" Inhibited="false" MajorFault="true">
+<EKey State="CompatibleModule"/>
+<Ports>
+<Port Id="1" Address="2" Type="Compact" Upstream="true"/>
+</Ports>
+<Communications CommMethod="536870913">
+<ConfigData ConfigSize="4">
+<Data>08 00 00 00 66 00 00 00 01 00 00 00</Data>
+</ConfigData>
+<Connections>
+<Connection Name="Input" RPI="20000" Type="Input" EventID="0" ProgrammaticallySendEventTrigger="false">
+<InputTag>
+<ForceData>00 00 00 00 03 08 19 07 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_DI16:I:0">
+<DataValueMember Name="Fault" DataType="DINT" Radix="Binary" Value="2#0000_0000_0000_0000_0000_0000_0000_0000"/>
+<DataValueMember Name="Data" DataType="INT" Radix="Binary" Value="2#0000_1000_0000_0011"/>
+</Structure>
+</Data>
+</InputTag>
+</Connection>
+</Connections>
+</Communications>
+<ExtendedProperties>
+<public><ConfigID>250</ConfigID></public></ExtendedProperties>
+</Module>
+<Module CatalogNumber="1769-OB16/B" Vendor="1" ProductType="7" ProductCode="71" Major="2" Minor="1" ParentModule="Local" ParentModPortId="1" Inhibited="false" MajorFault="true">
+<EKey State="CompatibleModule"/>
+<Ports>
+<Port Id="1" Address="3" Type="Compact" Upstream="true"/>
+</Ports>
+<Communications CommMethod="536870913">
+<ConfigTag ConfigSize="14">
+<Data>12 00 00 00 66 00 00 00 01 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_DO16:C:0">
+<DataValueMember Name="Config" DataType="INT" Radix="Binary" Value="2#0000_0000_0000_0000"/>
+<DataValueMember Name="ProgToFaultEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="ProgMode" DataType="INT" Radix="Binary" Value="2#0000_0000_0000_0000"/>
+<DataValueMember Name="ProgValue" DataType="INT" Radix="Binary" Value="2#0000_0000_0000_0000"/>
+<DataValueMember Name="FaultMode" DataType="INT" Radix="Binary" Value="2#0000_0000_0000_0000"/>
+<DataValueMember Name="FaultValue" DataType="INT" Radix="Binary" Value="2#0000_0000_0000_0000"/>
+</Structure>
+</Data>
+</ConfigTag>
+<Connections>
+<Connection Name="Output" RPI="20000" Type="Output" EventID="0" ProgrammaticallySendEventTrigger="false">
+<InputTag>
+<ForceData>00 00 00 00 00 00 03 08 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_DO16:I:0">
+<DataValueMember Name="Fault" DataType="DINT" Radix="Binary" Value="2#0000_0000_0000_0000_0000_0000_0000_0000"/>
+<DataValueMember Name="ReadBack" DataType="INT" Radix="Binary" Value="2#0000_0000_0000_0000"/>
+</Structure>
+</Data>
+</InputTag>
+<OutputTag>
+<Data>00 00 00 00</Data>
+<ForceData>00 00 00 00 00 00 00 00 00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_DO16:O:0">
+<DataValueMember Name="Data" DataType="INT" Radix="Binary" Value="2#0000_0000_0000_0000"/>
+</Structure>
+</Data>
+</OutputTag>
+</Connection>
+</Connections>
+</Communications>
+<ExtendedProperties>
+<public><ConfigID>150</ConfigID></public></ExtendedProperties>
+</Module>
+<Module CatalogNumber="1769-IF4I/A" Vendor="1" ProductType="10" ProductCode="44" Major="1" Minor="1" ParentModule="Local" ParentModPortId="1" Inhibited="false" MajorFault="true">
+<EKey State="CompatibleModule"/>
+<Ports>
+<Port Id="1" Address="4" Type="Compact" Upstream="true"/>
+</Ports>
+<Communications CommMethod="536870913">
+<ConfigTag ConfigSize="56">
+<Data>3C 00 00 00 66 00 00 00 01 00 00 00 64 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_IF4I:C:0">
+<DataValueMember Name="RTSInterval" DataType="INT" Radix="Decimal" Value="100"/>
+<DataValueMember Name="RTSEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0Filter" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch0AlarmInterruptEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0AlarmLatchEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0AlarmEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0En" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0Range" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch0DataFormat" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch0HAlarmLimit" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch0LAlarmLimit" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch0AlarmDeadband" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1Filter" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1AlarmInterruptEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1AlarmLatchEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1AlarmEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1En" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1Range" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1DataFormat" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1HAlarmLimit" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1LAlarmLimit" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1AlarmDeadband" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2Filter" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2AlarmInterruptEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2AlarmLatchEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2AlarmEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2En" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2Range" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2DataFormat" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2HAlarmLimit" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2LAlarmLimit" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2AlarmDeadband" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3Filter" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3AlarmInterruptEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3AlarmLatchEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3AlarmEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3En" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3Range" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3DataFormat" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3HAlarmLimit" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3LAlarmLimit" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3AlarmDeadband" DataType="INT" Radix="Decimal" Value="0"/>
+</Structure>
+</Data>
+</ConfigTag>
+<Connections>
+<Connection Name="Output" RPI="80000" Type="Output" EventID="0" ProgrammaticallySendEventTrigger="false">
+<InputTag>
+<ForceData>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_IF4I:I:0">
+<DataValueMember Name="Fault" DataType="DINT" Radix="Binary" Value="2#0000_0000_0000_0000_0000_0000_0000_0000"/>
+<DataValueMember Name="Ch0Data" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1Data" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2Data" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3Data" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="RealTimeSample" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="CombinedStatus" DataType="SINT" Radix="Binary" Value="2#0000_0000"/>
+<DataValueMember Name="Ch0Status" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1Status" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2Status" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3Status" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0_1Status" DataType="SINT" Radix="Binary" Value="2#0000_0000"/>
+<DataValueMember Name="Ch0OverRange" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0UnderRange" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0HAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0LAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1OverRange" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1UnderRange" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1HAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1LAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2_3Status" DataType="SINT" Radix="Binary" Value="2#0000_0000"/>
+<DataValueMember Name="Ch2OverRange" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2UnderRange" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2HAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2LAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3OverRange" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3UnderRange" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3HAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3LAlarm" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</InputTag>
+<OutputTag>
+<Data>00 00 00 00</Data>
+<ForceData>00 00 00 00 00 00 00 00 00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_IF4I:O:0">
+<DataValueMember Name="AlarmUnlatch" DataType="INT" Radix="Binary" Value="2#0000_0000_0000_0000"/>
+<DataValueMember Name="Ch0HAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0LAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1HAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1LAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2HAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2LAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3HAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3LAlarmUnlatch" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</OutputTag>
+</Connection>
+</Connections>
+</Communications>
+<ExtendedProperties>
+<public><ConfigID>130</ConfigID></public></ExtendedProperties>
+</Module>
+<Module CatalogNumber="1769-OF4/A" Vendor="1" ProductType="10" ProductCode="48" Major="1" Minor="1" ParentModule="Local" ParentModPortId="1" Inhibited="false" MajorFault="true">
+<EKey State="CompatibleModule"/>
+<Ports>
+<Port Id="1" Address="5" Type="Compact" Upstream="true"/>
+</Ports>
+<Communications>
+<ConfigTag ConfigSize="68">
+<Data>48 00 00 00 66 00 00 00 01 00 00 00 00 80 00 00 
+00 00 00 00 FF 7F 01 80 00 00 00 00 00 00 00 00 
+00 00 00 00 FF 7F 01 80 00 00 00 00 00 00 00 00 
+00 00 00 00 FF 7F 01 80 00 00 00 00 00 00 00 00 
+00 00 00 00 FF 7F 01 80 00 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_OF4:C:0">
+<DataValueMember Name="Ch0LimitAlarmLatchEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0OutputEn" DataType="BOOL" Value="1"/>
+<DataValueMember Name="Ch0RangeType" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch0DataFormat" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch0HClampValue" DataType="INT" Radix="Decimal" Value="32767"/>
+<DataValueMember Name="Ch0LClampValue" DataType="INT" Radix="Decimal" Value="-32767"/>
+<DataValueMember Name="Ch1LimitAlarmLatchEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1OutputEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1RangeType" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1DataFormat" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1HClampValue" DataType="INT" Radix="Decimal" Value="32767"/>
+<DataValueMember Name="Ch1LClampValue" DataType="INT" Radix="Decimal" Value="-32767"/>
+<DataValueMember Name="Ch2LimitAlarmLatchEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2OutputEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2RangeType" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2DataFormat" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2HClampValue" DataType="INT" Radix="Decimal" Value="32767"/>
+<DataValueMember Name="Ch2LClampValue" DataType="INT" Radix="Decimal" Value="-32767"/>
+<DataValueMember Name="Ch3LimitAlarmLatchEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3OutputEn" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3RangeType" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3DataFormat" DataType="SINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3HClampValue" DataType="INT" Radix="Decimal" Value="32767"/>
+<DataValueMember Name="Ch3LClampValue" DataType="INT" Radix="Decimal" Value="-32767"/>
+</Structure>
+</Data>
+</ConfigTag>
+<Connections>
+<Connection Name="Output" RPI="80000" Type="Output" EventID="0" ProgrammaticallySendEventTrigger="false">
+<InputTag>
+<ForceData>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_OF4:I:0">
+<DataValueMember Name="Fault" DataType="DINT" Radix="Binary" Value="2#0000_0000_0000_0000_0000_0000_0000_0000"/>
+<DataValueMember Name="Ch0Status" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1Status" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2Status" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3Status" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0HAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0LAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1HAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1LAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2HAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2LAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3HAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3LAlarm" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0ReadBack" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1ReadBack" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2ReadBack" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3ReadBack" DataType="INT" Radix="Decimal" Value="0"/>
+</Structure>
+</Data>
+</InputTag>
+<OutputTag>
+<Data>00 00 00 00 00 00 00 00 00 00 00 00</Data>
+<ForceData>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00</ForceData>
+<Data Format="Decorated">
+<Structure DataType="AB:1769_OF4:O:0">
+<DataValueMember Name="Ch0Data" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch1Data" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch2Data" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch3Data" DataType="INT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Ch0HAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch0LAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1HAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch1LAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2HAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch2LAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3HAlarmUnlatch" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Ch3LAlarmUnlatch" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</OutputTag>
+</Connection>
+</Connections>
+</Communications>
+<ExtendedProperties>
+<public><ConfigID>100</ConfigID></public></ExtendedProperties>
+</Module>
+</Modules>
+<AddOnInstructionDefinitions/>
+<Tags>
+<Tag Name="ALTURA" TagType="Alias" Radix="Decimal" AliasFor="Local:4:I.Ch0Data" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Sinal de 0 a 10V do sensor de altura da peça]]>
+</Description>
+</Tag>
+<Tag Name="B0" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.0" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Pressostato]]>
+</Description>
+</Tag>
+<Tag Name="B1" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.1" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Magazine recuado]]>
+</Description>
+</Tag>
+<Tag Name="B2" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.2" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Magazine avançado]]>
+</Description>
+</Tag>
+<Tag Name="B31" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.9" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Plataforma em baixo]]>
+</Description>
+</Tag>
+<Tag Name="B32" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.10" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Plataforma em cima]]>
+</Description>
+</Tag>
+<Tag Name="B33" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.11" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Cilindro de expulsão recuado]]>
+</Description>
+</Tag>
+<Tag Name="B34" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.12" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Cilindro de expulsão avançado]]>
+</Description>
+</Tag>
+<Tag Name="B5" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.5" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Sensor de vácuo]]>
+</Description>
+</Tag>
+<Tag Name="B6" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.6" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Sensor de presença de peça]]>
+</Description>
+</Tag>
+<Tag Name="B7" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.7" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Botão de partida]]>
+</Description>
+</Tag>
+<Tag Name="CAP" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.14" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Sensor capacitivo]]>
+</Description>
+</Tag>
+<Tag Name="E3_B20" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].16" ExternalAccess="Read/Write"/>
+<Tag Name="E3_B21" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].17" ExternalAccess="Read/Write"/>
+<Tag Name="E3_B22" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].18" ExternalAccess="Read/Write"/>
+<Tag Name="E3_B23" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].19" ExternalAccess="Read/Write"/>
+<Tag Name="E3_B24" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].20" ExternalAccess="Read/Write"/>
+<Tag Name="E3_B25" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].21" ExternalAccess="Read/Write"/>
+<Tag Name="E3_B26" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].22" ExternalAccess="Read/Write"/>
+<Tag Name="E3_B27" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].23" ExternalAccess="Read/Write"/>
+<Tag Name="E3_M30" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].16" ExternalAccess="Read/Write"/>
+<Tag Name="E3_PARTIDA_A" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].24" ExternalAccess="Read/Write"/>
+<Tag Name="E3_PRONTO" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].24" ExternalAccess="Read/Write"/>
+<Tag Name="E3_Y31" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].17" ExternalAccess="Read/Write"/>
+<Tag Name="E3_Y32" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].18" ExternalAccess="Read/Write"/>
+<Tag Name="E3_Y33" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].19" ExternalAccess="Read/Write"/>
+<Tag Name="E3_Y34" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].20" ExternalAccess="Read/Write"/>
+<Tag Name="E3_Y35" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].21" ExternalAccess="Read/Write"/>
+<Tag Name="E3_Y36" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].22" ExternalAccess="Read/Write"/>
+<Tag Name="E3_Y37" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].23" ExternalAccess="Read/Write"/>
+<Tag Name="E4_B31" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].25" ExternalAccess="Read/Write"/>
+<Tag Name="E4_B32" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].26" ExternalAccess="Read/Write"/>
+<Tag Name="E4_B33" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].27" ExternalAccess="Read/Write"/>
+<Tag Name="E4_B34" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].28" ExternalAccess="Read/Write"/>
+<Tag Name="E4_B37" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].31" ExternalAccess="Read/Write"/>
+<Tag Name="E4_M_DIR" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].28" ExternalAccess="Read/Write"/>
+<Tag Name="E4_M_LIGA" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].27" ExternalAccess="Read/Write"/>
+<Tag Name="E4_S35" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].29" ExternalAccess="Read/Write"/>
+<Tag Name="E4_S36" TagType="Alias" Radix="Decimal" AliasFor="Local:1:I.Data[0].30" ExternalAccess="Read/Write"/>
+<Tag Name="E4_Y41" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].25" ExternalAccess="Read/Write"/>
+<Tag Name="E4_Y42" TagType="Alias" Radix="Decimal" AliasFor="Local:1:O.Data[0].26" ExternalAccess="Read/Write"/>
+<Tag Name="IND" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.13" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Sensor indutivo]]>
+</Description>
+</Tag>
+<Tag Name="OPT" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.15" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Sensor óptico]]>
+</Description>
+</Tag>
+<Tag Name="PARTIDA_S" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.8" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Comunicação - sinal de partida para a estação seguinte]]>
+</Description>
+</Tag>
+<Tag Name="PRONTO" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.8" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Comunicação - estação seguinte pronta]]>
+</Description>
+</Tag>
+<Tag Name="S3" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.3" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Rotativo no magazine]]>
+</Description>
+</Tag>
+<Tag Name="S4" TagType="Alias" Radix="Decimal" AliasFor="Local:2:I.Data.4" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Rotativo na plataforma]]>
+</Description>
+</Tag>
+<Tag Name="Y1" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.1" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Avançar o magazine]]>
+</Description>
+</Tag>
+<Tag Name="Y2" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.2" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Ligar o vácuo]]>
+</Description>
+</Tag>
+<Tag Name="Y3" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.3" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Ligar o ar para soltar a peça da ventosa]]>
+</Description>
+</Tag>
+<Tag Name="Y31" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.9" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Subir a plataforma]]>
+</Description>
+</Tag>
+<Tag Name="Y32" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.10" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Descer a plataforma]]>
+</Description>
+</Tag>
+<Tag Name="Y33" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.11" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Avançar o cilindro de expulsão]]>
+</Description>
+</Tag>
+<Tag Name="Y34" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.12" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Ligar o colchão de ar da rampa]]>
+</Description>
+</Tag>
+<Tag Name="Y4" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.4" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Mover o atuador rotativo para a plataforma]]>
+</Description>
+</Tag>
+<Tag Name="Y5" TagType="Alias" Radix="Decimal" AliasFor="Local:3:O.Data.5" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Mover o atuador rotativo para o magazine]]>
+</Description>
+</Tag>
+<Tag Name="HMI_DESLIGAR" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[App - pulso para desligar o modo automatico (termina o ciclo atual)]]>
+</Description>
+<Data>00</Data>
+<Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data>
+</Tag>
+<Tag Name="HMI_LIGADO" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[App - modo automatico ligado (ciclos continuos)]]>
+</Description>
+<Data>00</Data>
+<Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data>
+</Tag>
+<Tag Name="HMI_LIGAR" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[App - pulso para ligar o modo automatico]]>
+</Description>
+<Data>00</Data>
+<Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data>
+</Tag>
+<Tag Name="PECAS_PRODUZIDAS" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[Contador de pecas que completaram o processo (passo 41)]]>
+</Description>
+<Data>00 00 00 00</Data>
+<Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data>
+</Tag>
+<Tag Name="HMI_PAUSADO" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">
+<Description>
+<![CDATA[App - planta pausada pelo DESLIGAR (LIGAR continua de onde parou)]]>
+</Description>
+<Data>00</Data>
+<Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data>
+</Tag>
+</Tags>
+<Programs>
+<Program Name="MainProgram" TestEdits="false" MainRoutineName="MainRoutine" Disabled="false">
+<Tags>
+<Tag Name="PARTIDA_ARMADA" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">
+<Data>01</Data>
+<Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="1"/>
+</Data>
+</Tag>
+<Tag Name="sequencia" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">
+<Data>00 00 00 00</Data>
+<Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data>
+</Tag>
+<Tag Name="sequencial" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">
+<Data>02 00 00 00</Data>
+<Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="2"/>
+</Data>
+</Tag>
+<Tag Name="Tempo" TagType="Base" DataType="FBD_TIMER" Constant="false" ExternalAccess="Read/Write">
+<Data>01 00 00 00 01 00 00 00 D0 07 00 00 00 00 00 00 
+00 00 00 00 01 00 00 00 91 63 19 00 00 16 00 00 
+6F 12 83 3A 00 00 00 00 00 00 00 00 01 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="FBD_TIMER">
+<DataValueMember Name="EnableIn" DataType="BOOL" Value="1"/>
+<DataValueMember Name="TimerEnable" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PRE" DataType="DINT" Radix="Decimal" Value="2000"/>
+<DataValueMember Name="Reset" DataType="BOOL" Value="0"/>
+<DataValueMember Name="EnableOut" DataType="BOOL" Value="1"/>
+<DataValueMember Name="ACC" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="EN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="TT" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Status" DataType="DINT" Radix="Hex" Value="16#0000_0000"/>
+<DataValueMember Name="InstructFault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PresetInv" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</Tag>
+<Tag Name="T_E3_MOVER" TagType="Base" DataType="FBD_TIMER" Constant="false" ExternalAccess="Read/Write">
+<Data>01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="FBD_TIMER">
+<DataValueMember Name="EnableIn" DataType="BOOL" Value="1"/>
+<DataValueMember Name="TimerEnable" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PRE" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Reset" DataType="BOOL" Value="0"/>
+<DataValueMember Name="EnableOut" DataType="BOOL" Value="0"/>
+<DataValueMember Name="ACC" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="EN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="TT" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Status" DataType="DINT" Radix="Hex" Value="16#0000_0000"/>
+<DataValueMember Name="InstructFault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PresetInv" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</Tag>
+<Tag Name="T_E3_PEGAR" TagType="Base" DataType="FBD_TIMER" Constant="false" ExternalAccess="Read/Write">
+<Data>01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="FBD_TIMER">
+<DataValueMember Name="EnableIn" DataType="BOOL" Value="1"/>
+<DataValueMember Name="TimerEnable" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PRE" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Reset" DataType="BOOL" Value="0"/>
+<DataValueMember Name="EnableOut" DataType="BOOL" Value="0"/>
+<DataValueMember Name="ACC" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="EN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="TT" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Status" DataType="DINT" Radix="Hex" Value="16#0000_0000"/>
+<DataValueMember Name="InstructFault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PresetInv" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</Tag>
+<Tag Name="T_E3_SOLTAR" TagType="Base" DataType="FBD_TIMER" Constant="false" ExternalAccess="Read/Write">
+<Data>01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="FBD_TIMER">
+<DataValueMember Name="EnableIn" DataType="BOOL" Value="1"/>
+<DataValueMember Name="TimerEnable" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PRE" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Reset" DataType="BOOL" Value="0"/>
+<DataValueMember Name="EnableOut" DataType="BOOL" Value="0"/>
+<DataValueMember Name="ACC" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="EN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="TT" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Status" DataType="DINT" Radix="Hex" Value="16#0000_0000"/>
+<DataValueMember Name="InstructFault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PresetInv" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</Tag>
+<Tag Name="T_E4_VACUO" TagType="Base" DataType="FBD_TIMER" Constant="false" ExternalAccess="Read/Write">
+<Data>01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="FBD_TIMER">
+<DataValueMember Name="EnableIn" DataType="BOOL" Value="1"/>
+<DataValueMember Name="TimerEnable" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PRE" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Reset" DataType="BOOL" Value="0"/>
+<DataValueMember Name="EnableOut" DataType="BOOL" Value="0"/>
+<DataValueMember Name="ACC" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="EN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="TT" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Status" DataType="DINT" Radix="Hex" Value="16#0000_0000"/>
+<DataValueMember Name="InstructFault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PresetInv" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</Tag>
+<Tag Name="T_RETORNO" TagType="Base" DataType="FBD_TIMER" Constant="false" ExternalAccess="Read/Write">
+<Data>05 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="FBD_TIMER">
+<DataValueMember Name="EnableIn" DataType="BOOL" Value="1"/>
+<DataValueMember Name="TimerEnable" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PRE" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Reset" DataType="BOOL" Value="1"/>
+<DataValueMember Name="EnableOut" DataType="BOOL" Value="1"/>
+<DataValueMember Name="ACC" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="EN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="TT" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Status" DataType="DINT" Radix="Hex" Value="16#0000_0000"/>
+<DataValueMember Name="InstructFault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PresetInv" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</Tag>
+<Tag Name="T_SOPRO" TagType="Base" DataType="FBD_TIMER" Constant="false" ExternalAccess="Read/Write">
+<Data>05 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00</Data>
+<Data Format="Decorated">
+<Structure DataType="FBD_TIMER">
+<DataValueMember Name="EnableIn" DataType="BOOL" Value="1"/>
+<DataValueMember Name="TimerEnable" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PRE" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="Reset" DataType="BOOL" Value="1"/>
+<DataValueMember Name="EnableOut" DataType="BOOL" Value="1"/>
+<DataValueMember Name="ACC" DataType="DINT" Radix="Decimal" Value="0"/>
+<DataValueMember Name="EN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="TT" DataType="BOOL" Value="0"/>
+<DataValueMember Name="DN" DataType="BOOL" Value="0"/>
+<DataValueMember Name="Status" DataType="DINT" Radix="Hex" Value="16#0000_0000"/>
+<DataValueMember Name="InstructFault" DataType="BOOL" Value="0"/>
+<DataValueMember Name="PresetInv" DataType="BOOL" Value="0"/>
+</Structure>
+</Data>
+</Tag>
+</Tags>
+<Routines>
+<Routine Name="MainRoutine" Type="RLL">
+<RLLContent>
+<Rung Number="0" Type="N">
+<Text>
+<![CDATA[JSR(ROTINA02,0);]]>
+</Text>
+</Rung>
+</RLLContent>
+</Routine>
+<Routine Name="ROTINA02" Type="ST">
+<STContent>
+<Line Number="0">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="1">
+<![CDATA[// PRIMEIRO SCAN - ESTADO INICIAL SEGURO]]>
+</Line>
+<Line Number="2">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="3">
+<![CDATA[]]>
+</Line>
+<Line Number="4">
+<![CDATA[IF S:FS THEN]]>
+</Line>
+<Line Number="5">
+<![CDATA[]]>
+</Line>
+<Line Number="6">
+<![CDATA[    sequencia := 0;]]>
+</Line>
+<Line Number="7">
+<![CDATA[    PARTIDA_ARMADA := 0;]]>
+</Line>
+<Line Number="8">
+<![CDATA[    HMI_LIGADO := 0;]]>
+</Line>
+<Line Number="9">
+<![CDATA[    HMI_LIGAR := 0;]]>
+</Line>
+<Line Number="10">
+<![CDATA[    HMI_DESLIGAR := 0;]]>
+</Line>
+<Line Number="11">
+<![CDATA[    HMI_PAUSADO := 0;]]>
+</Line>
+<Line Number="12">
+<![CDATA[]]>
+</Line>
+<Line Number="13">
+<![CDATA[    // ------------------------------------------------------]]>
+</Line>
+<Line Number="14">
+<![CDATA[    // ESTACAO 1 / 2]]>
+</Line>
+<Line Number="15">
+<![CDATA[    // ------------------------------------------------------]]>
+</Line>
+<Line Number="16">
+<![CDATA[    Y1 := 0;]]>
+</Line>
+<Line Number="17">
+<![CDATA[    Y2 := 0;]]>
+</Line>
+<Line Number="18">
+<![CDATA[    Y3 := 0;]]>
+</Line>
+<Line Number="19">
+<![CDATA[    Y4 := 0;]]>
+</Line>
+<Line Number="20">
+<![CDATA[    Y5 := 0;]]>
+</Line>
+<Line Number="21">
+<![CDATA[]]>
+</Line>
+<Line Number="22">
+<![CDATA[    Y31 := 0;]]>
+</Line>
+<Line Number="23">
+<![CDATA[    Y32 := 0;]]>
+</Line>
+<Line Number="24">
+<![CDATA[    Y33 := 0;]]>
+</Line>
+<Line Number="25">
+<![CDATA[    Y34 := 0;]]>
+</Line>
+<Line Number="26">
+<![CDATA[]]>
+</Line>
+<Line Number="27">
+<![CDATA[    PARTIDA_S := 0;]]>
+</Line>
+<Line Number="28">
+<![CDATA[]]>
+</Line>
+<Line Number="29">
+<![CDATA[    // ------------------------------------------------------]]>
+</Line>
+<Line Number="30">
+<![CDATA[    // ESTACAO 3]]>
+</Line>
+<Line Number="31">
+<![CDATA[    // ------------------------------------------------------]]>
+</Line>
+<Line Number="32">
+<![CDATA[    E3_M30 := 0;]]>
+</Line>
+<Line Number="33">
+<![CDATA[]]>
+</Line>
+<Line Number="34">
+<![CDATA[    E3_Y31 := 0;]]>
+</Line>
+<Line Number="35">
+<![CDATA[    E3_Y32 := 0;]]>
+</Line>
+<Line Number="36">
+<![CDATA[    E3_Y33 := 0;]]>
+</Line>
+<Line Number="37">
+<![CDATA[    E3_Y34 := 0;]]>
+</Line>
+<Line Number="38">
+<![CDATA[    E3_Y35 := 0;]]>
+</Line>
+<Line Number="39">
+<![CDATA[    E3_Y36 := 0;]]>
+</Line>
+<Line Number="40">
+<![CDATA[    E3_Y37 := 0;]]>
+</Line>
+<Line Number="41">
+<![CDATA[]]>
+</Line>
+<Line Number="42">
+<![CDATA[    E3_PRONTO := 0;]]>
+</Line>
+<Line Number="43">
+<![CDATA[]]>
+</Line>
+<Line Number="44">
+<![CDATA[    T_E3_MOVER.TimerEnable := 0;]]>
+</Line>
+<Line Number="45">
+<![CDATA[    T_E3_MOVER.Reset := 1;]]>
+</Line>
+<Line Number="46">
+<![CDATA[    TONR(T_E3_MOVER);]]>
+</Line>
+<Line Number="47">
+<![CDATA[]]>
+</Line>
+<Line Number="48">
+<![CDATA[    T_E3_PEGAR.TimerEnable := 0;]]>
+</Line>
+<Line Number="49">
+<![CDATA[    T_E3_PEGAR.Reset := 1;]]>
+</Line>
+<Line Number="50">
+<![CDATA[    TONR(T_E3_PEGAR);]]>
+</Line>
+<Line Number="51">
+<![CDATA[]]>
+</Line>
+<Line Number="52">
+<![CDATA[    T_E3_SOLTAR.TimerEnable := 0;]]>
+</Line>
+<Line Number="53">
+<![CDATA[    T_E3_SOLTAR.Reset := 1;]]>
+</Line>
+<Line Number="54">
+<![CDATA[    TONR(T_E3_SOLTAR);]]>
+</Line>
+<Line Number="55">
+<![CDATA[]]>
+</Line>
+<Line Number="56">
+<![CDATA[    // ------------------------------------------------------]]>
+</Line>
+<Line Number="57">
+<![CDATA[    // ESTACAO 4]]>
+</Line>
+<Line Number="58">
+<![CDATA[    // ------------------------------------------------------]]>
+</Line>
+<Line Number="59">
+<![CDATA[    E4_Y41 := 0;]]>
+</Line>
+<Line Number="60">
+<![CDATA[    E4_Y42 := 0;]]>
+</Line>
+<Line Number="61">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="62">
+<![CDATA[    E4_M_DIR := 0;]]>
+</Line>
+<Line Number="63">
+<![CDATA[]]>
+</Line>
+<Line Number="64">
+<![CDATA[    T_E4_VACUO.TimerEnable := 0;]]>
+</Line>
+<Line Number="65">
+<![CDATA[    T_E4_VACUO.Reset := 1;]]>
+</Line>
+<Line Number="66">
+<![CDATA[    TONR(T_E4_VACUO);]]>
+</Line>
+<Line Number="67">
+<![CDATA[]]>
+</Line>
+<Line Number="68">
+<![CDATA[END_IF;]]>
+</Line>
+<Line Number="69">
+<![CDATA[]]>
+</Line>
+<Line Number="70">
+<![CDATA[]]>
+</Line>
+<Line Number="71">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="72">
+<![CDATA[// DEVICENET EM RUN]]>
+</Line>
+<Line Number="73">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="74">
+<![CDATA[]]>
+</Line>
+<Line Number="75">
+<![CDATA[Local:1:O.CommandRegister.Run := 1;]]>
+</Line>
+<Line Number="76">
+<![CDATA[]]>
+</Line>
+<Line Number="77">
+<![CDATA[]]>
+</Line>
+<Line Number="78">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="79">
+<![CDATA[// SEQUENCIAS 0 ATE 41]]>
+</Line>
+<Line Number="80">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="81">
+<![CDATA[]]>
+</Line>
+<Line Number="82">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="83">
+<![CDATA[// COMANDOS DO APP (PYTHON / PYLOGIX)]]>
+</Line>
+<Line Number="84">
+<![CDATA[// HMI_LIGAR    -> liga o modo automatico (ciclos continuos)]]>
+</Line>
+<Line Number="85">
+<![CDATA[// HMI_DESLIGAR -> PAUSA NA HORA (motores param, pneumatica segura a posicao)]]>
+</Line>
+<Line Number="86">
+<![CDATA[// HMI_LIGAR de novo -> continua do mesmo passo]]>
+</Line>
+<Line Number="87">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="88">
+<![CDATA[]]>
+</Line>
+<Line Number="89">
+<![CDATA[IF HMI_LIGAR THEN]]>
+</Line>
+<Line Number="90">
+<![CDATA[    HMI_LIGADO := 1;]]>
+</Line>
+<Line Number="91">
+<![CDATA[    HMI_PAUSADO := 0;]]>
+</Line>
+<Line Number="92">
+<![CDATA[    HMI_LIGAR := 0;]]>
+</Line>
+<Line Number="93">
+<![CDATA[END_IF;]]>
+</Line>
+<Line Number="94">
+<![CDATA[]]>
+</Line>
+<Line Number="95">
+<![CDATA[IF HMI_DESLIGAR THEN]]>
+</Line>
+<Line Number="96">
+<![CDATA[    HMI_LIGADO := 0;]]>
+</Line>
+<Line Number="97">
+<![CDATA[    HMI_PAUSADO := 1;]]>
+</Line>
+<Line Number="98">
+<![CDATA[    HMI_DESLIGAR := 0;]]>
+</Line>
+<Line Number="99">
+<![CDATA[END_IF;]]>
+</Line>
+<Line Number="100">
+<![CDATA[]]>
+</Line>
+<Line Number="101">
+<![CDATA[]]>
+</Line>
+<Line Number="102">
+<![CDATA[// Pausado: motores desligados e a sequencia nao avanca]]>
+</Line>
+<Line Number="103">
+<![CDATA[IF HMI_PAUSADO THEN]]>
+</Line>
+<Line Number="104">
+<![CDATA[    E3_M30 := 0;]]>
+</Line>
+<Line Number="105">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="106">
+<![CDATA[ELSE]]>
+</Line>
+<Line Number="107">
+<![CDATA[]]>
+</Line>
+<Line Number="108">
+<![CDATA[CASE sequencia OF]]>
+</Line>
+<Line Number="109">
+<![CDATA[]]>
+</Line>
+<Line Number="110">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="111">
+<![CDATA[// 0 - AGUARDA PARTIDA / FURADEIRA NA POSICAO INICIAL]]>
+</Line>
+<Line Number="112">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="113">
+<![CDATA[0:]]>
+</Line>
+<Line Number="114">
+<![CDATA[    PARTIDA_S := 0;]]>
+</Line>
+<Line Number="115">
+<![CDATA[]]>
+</Line>
+<Line Number="116">
+<![CDATA[    // Estacao 3 disponivel]]>
+</Line>
+<Line Number="117">
+<![CDATA[    E3_PRONTO := 1;]]>
+</Line>
+<Line Number="118">
+<![CDATA[]]>
+</Line>
+<Line Number="119">
+<![CDATA[    // Posicao inicial da furadeira]]>
+</Line>
+<Line Number="120">
+<![CDATA[    E3_M30 := 0;]]>
+</Line>
+<Line Number="121">
+<![CDATA[    E3_Y31 := 0;]]>
+</Line>
+<Line Number="122">
+<![CDATA[]]>
+</Line>
+<Line Number="123">
+<![CDATA[    // B21 = furadeira em cima]]>
+</Line>
+<Line Number="124">
+<![CDATA[    IF NOT E3_B21 THEN]]>
+</Line>
+<Line Number="125">
+<![CDATA[        E3_Y32 := 1;]]>
+</Line>
+<Line Number="126">
+<![CDATA[    ELSE]]>
+</Line>
+<Line Number="127">
+<![CDATA[        E3_Y32 := 0;]]>
+</Line>
+<Line Number="128">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="129">
+<![CDATA[]]>
+</Line>
+<Line Number="130">
+<![CDATA[    // Reset timer do sopro]]>
+</Line>
+<Line Number="131">
+<![CDATA[    T_SOPRO.TimerEnable := 0;]]>
+</Line>
+<Line Number="132">
+<![CDATA[    T_SOPRO.Reset := 1;]]>
+</Line>
+<Line Number="133">
+<![CDATA[    TONR(T_SOPRO);]]>
+</Line>
+<Line Number="134">
+<![CDATA[]]>
+</Line>
+<Line Number="135">
+<![CDATA[    // Reset timer de retorno]]>
+</Line>
+<Line Number="136">
+<![CDATA[    T_RETORNO.TimerEnable := 0;]]>
+</Line>
+<Line Number="137">
+<![CDATA[    T_RETORNO.Reset := 1;]]>
+</Line>
+<Line Number="138">
+<![CDATA[    TONR(T_RETORNO);]]>
+</Line>
+<Line Number="139">
+<![CDATA[]]>
+</Line>
+<Line Number="140">
+<![CDATA[    // Reset timers estacao 3]]>
+</Line>
+<Line Number="141">
+<![CDATA[    T_E3_MOVER.TimerEnable := 0;]]>
+</Line>
+<Line Number="142">
+<![CDATA[    T_E3_MOVER.Reset := 1;]]>
+</Line>
+<Line Number="143">
+<![CDATA[    TONR(T_E3_MOVER);]]>
+</Line>
+<Line Number="144">
+<![CDATA[]]>
+</Line>
+<Line Number="145">
+<![CDATA[    T_E3_PEGAR.TimerEnable := 0;]]>
+</Line>
+<Line Number="146">
+<![CDATA[    T_E3_PEGAR.Reset := 1;]]>
+</Line>
+<Line Number="147">
+<![CDATA[    TONR(T_E3_PEGAR);]]>
+</Line>
+<Line Number="148">
+<![CDATA[]]>
+</Line>
+<Line Number="149">
+<![CDATA[    T_E3_SOLTAR.TimerEnable := 0;]]>
+</Line>
+<Line Number="150">
+<![CDATA[    T_E3_SOLTAR.Reset := 1;]]>
+</Line>
+<Line Number="151">
+<![CDATA[    TONR(T_E3_SOLTAR);]]>
+</Line>
+<Line Number="152">
+<![CDATA[]]>
+</Line>
+<Line Number="153">
+<![CDATA[    // Estacao 4 em estado seguro]]>
+</Line>
+<Line Number="154">
+<![CDATA[    E4_Y41 := 0;]]>
+</Line>
+<Line Number="155">
+<![CDATA[    E4_Y42 := 0;]]>
+</Line>
+<Line Number="156">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="157">
+<![CDATA[    E4_M_DIR := 0;]]>
+</Line>
+<Line Number="158">
+<![CDATA[]]>
+</Line>
+<Line Number="159">
+<![CDATA[    T_E4_VACUO.TimerEnable := 0;]]>
+</Line>
+<Line Number="160">
+<![CDATA[    T_E4_VACUO.Reset := 1;]]>
+</Line>
+<Line Number="161">
+<![CDATA[    TONR(T_E4_VACUO);]]>
+</Line>
+<Line Number="162">
+<![CDATA[]]>
+</Line>
+<Line Number="163">
+<![CDATA[    // Armar botao de partida (exige soltar o botao antes)]]>
+</Line>
+<Line Number="164">
+<![CDATA[    IF NOT B7 THEN]]>
+</Line>
+<Line Number="165">
+<![CDATA[        PARTIDA_ARMADA := 1;]]>
+</Line>
+<Line Number="166">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="167">
+<![CDATA[]]>
+</Line>
+<Line Number="168">
+<![CDATA[    // Iniciar ciclo]]>
+</Line>
+<Line Number="169">
+<![CDATA[    // Partida pelo botao B7 ou pelo app (modo automatico)]]>
+</Line>
+<Line Number="170">
+<![CDATA[    IF ((PARTIDA_ARMADA AND B7) OR HMI_LIGADO) AND B0 AND E3_B21 THEN]]>
+</Line>
+<Line Number="171">
+<![CDATA[        PARTIDA_ARMADA := 0;]]>
+</Line>
+<Line Number="172">
+<![CDATA[        Y5 := 0;]]>
+</Line>
+<Line Number="173">
+<![CDATA[        Y4 := 1;]]>
+</Line>
+<Line Number="174">
+<![CDATA[        sequencia := 1;]]>
+</Line>
+<Line Number="175">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="176">
+<![CDATA[]]>
+</Line>
+<Line Number="177">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="178">
+<![CDATA[// 1 - ESPERAR ROTATIVO CHEGAR NA PLATAFORMA]]>
+</Line>
+<Line Number="179">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="180">
+<![CDATA[1:]]>
+</Line>
+<Line Number="181">
+<![CDATA[    Y5 := 0;]]>
+</Line>
+<Line Number="182">
+<![CDATA[    Y4 := 1;]]>
+</Line>
+<Line Number="183">
+<![CDATA[]]>
+</Line>
+<Line Number="184">
+<![CDATA[    IF S4 THEN]]>
+</Line>
+<Line Number="185">
+<![CDATA[        Y1 := 1;]]>
+</Line>
+<Line Number="186">
+<![CDATA[        sequencia := 2;]]>
+</Line>
+<Line Number="187">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="188">
+<![CDATA[]]>
+</Line>
+<Line Number="189">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="190">
+<![CDATA[// 2 - ESPERAR MAGAZINE AVANCAR]]>
+</Line>
+<Line Number="191">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="192">
+<![CDATA[2:]]>
+</Line>
+<Line Number="193">
+<![CDATA[    Y1 := 1;]]>
+</Line>
+<Line Number="194">
+<![CDATA[    Y5 := 0;]]>
+</Line>
+<Line Number="195">
+<![CDATA[    Y4 := 1;]]>
+</Line>
+<Line Number="196">
+<![CDATA[]]>
+</Line>
+<Line Number="197">
+<![CDATA[    IF B2 THEN]]>
+</Line>
+<Line Number="198">
+<![CDATA[        Y4 := 0;]]>
+</Line>
+<Line Number="199">
+<![CDATA[        Y5 := 1;]]>
+</Line>
+<Line Number="200">
+<![CDATA[        sequencia := 3;]]>
+</Line>
+<Line Number="201">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="202">
+<![CDATA[]]>
+</Line>
+<Line Number="203">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="204">
+<![CDATA[// 3 - ESPERAR ROTATIVO CHEGAR NO MAGAZINE]]>
+</Line>
+<Line Number="205">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="206">
+<![CDATA[3:]]>
+</Line>
+<Line Number="207">
+<![CDATA[    Y1 := 1;]]>
+</Line>
+<Line Number="208">
+<![CDATA[    Y4 := 0;]]>
+</Line>
+<Line Number="209">
+<![CDATA[    Y5 := 1;]]>
+</Line>
+<Line Number="210">
+<![CDATA[]]>
+</Line>
+<Line Number="211">
+<![CDATA[    IF S3 THEN]]>
+</Line>
+<Line Number="212">
+<![CDATA[        Y2 := 1;]]>
+</Line>
+<Line Number="213">
+<![CDATA[        sequencia := 4;]]>
+</Line>
+<Line Number="214">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="215">
+<![CDATA[]]>
+</Line>
+<Line Number="216">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="217">
+<![CDATA[// 4 - PEGAR PECA COM VACUO]]>
+</Line>
+<Line Number="218">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="219">
+<![CDATA[4:]]>
+</Line>
+<Line Number="220">
+<![CDATA[    Y1 := 1;]]>
+</Line>
+<Line Number="221">
+<![CDATA[    Y4 := 0;]]>
+</Line>
+<Line Number="222">
+<![CDATA[    Y5 := 1;]]>
+</Line>
+<Line Number="223">
+<![CDATA[    Y2 := 1;]]>
+</Line>
+<Line Number="224">
+<![CDATA[    Y3 := 0;]]>
+</Line>
+<Line Number="225">
+<![CDATA[]]>
+</Line>
+<Line Number="226">
+<![CDATA[    IF B5 THEN]]>
+</Line>
+<Line Number="227">
+<![CDATA[        Y1 := 0;]]>
+</Line>
+<Line Number="228">
+<![CDATA[        sequencia := 5;]]>
+</Line>
+<Line Number="229">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="230">
+<![CDATA[]]>
+</Line>
+<Line Number="231">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="232">
+<![CDATA[// 5 - ESPERAR MAGAZINE RECUAR]]>
+</Line>
+<Line Number="233">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="234">
+<![CDATA[5:]]>
+</Line>
+<Line Number="235">
+<![CDATA[    Y1 := 0;]]>
+</Line>
+<Line Number="236">
+<![CDATA[    Y2 := 1;]]>
+</Line>
+<Line Number="237">
+<![CDATA[    Y3 := 0;]]>
+</Line>
+<Line Number="238">
+<![CDATA[    Y4 := 0;]]>
+</Line>
+<Line Number="239">
+<![CDATA[    Y5 := 1;]]>
+</Line>
+<Line Number="240">
+<![CDATA[]]>
+</Line>
+<Line Number="241">
+<![CDATA[    IF B1 THEN]]>
+</Line>
+<Line Number="242">
+<![CDATA[        Y5 := 0;]]>
+</Line>
+<Line Number="243">
+<![CDATA[        Y4 := 1;]]>
+</Line>
+<Line Number="244">
+<![CDATA[        sequencia := 6;]]>
+</Line>
+<Line Number="245">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="246">
+<![CDATA[]]>
+</Line>
+<Line Number="247">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="248">
+<![CDATA[// 6 - LEVAR PECA PARA PLATAFORMA / ELEVADOR]]>
+</Line>
+<Line Number="249">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="250">
+<![CDATA[6:]]>
+</Line>
+<Line Number="251">
+<![CDATA[    Y1 := 0;]]>
+</Line>
+<Line Number="252">
+<![CDATA[    Y2 := 1;]]>
+</Line>
+<Line Number="253">
+<![CDATA[    Y3 := 0;]]>
+</Line>
+<Line Number="254">
+<![CDATA[    Y5 := 0;]]>
+</Line>
+<Line Number="255">
+<![CDATA[    Y4 := 1;]]>
+</Line>
+<Line Number="256">
+<![CDATA[]]>
+</Line>
+<Line Number="257">
+<![CDATA[    IF S4 THEN]]>
+</Line>
+<Line Number="258">
+<![CDATA[        Y2 := 0;]]>
+</Line>
+<Line Number="259">
+<![CDATA[        Y3 := 1;]]>
+</Line>
+<Line Number="260">
+<![CDATA[        sequencia := 7;]]>
+</Line>
+<Line Number="261">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="262">
+<![CDATA[]]>
+</Line>
+<Line Number="263">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="264">
+<![CDATA[// 7 - SOLTAR PECA COM SOPRO]]>
+</Line>
+<Line Number="265">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="266">
+<![CDATA[7:]]>
+</Line>
+<Line Number="267">
+<![CDATA[    Y2 := 0;]]>
+</Line>
+<Line Number="268">
+<![CDATA[    Y3 := 1;]]>
+</Line>
+<Line Number="269">
+<![CDATA[    Y5 := 0;]]>
+</Line>
+<Line Number="270">
+<![CDATA[    Y4 := 1;]]>
+</Line>
+<Line Number="271">
+<![CDATA[]]>
+</Line>
+<Line Number="272">
+<![CDATA[    T_SOPRO.PRE := 500;]]>
+</Line>
+<Line Number="273">
+<![CDATA[    T_SOPRO.Reset := 0;]]>
+</Line>
+<Line Number="274">
+<![CDATA[    T_SOPRO.TimerEnable := 1;]]>
+</Line>
+<Line Number="275">
+<![CDATA[    TONR(T_SOPRO);]]>
+</Line>
+<Line Number="276">
+<![CDATA[]]>
+</Line>
+<Line Number="277">
+<![CDATA[    IF T_SOPRO.DN THEN]]>
+</Line>
+<Line Number="278">
+<![CDATA[        Y3 := 0;]]>
+</Line>
+<Line Number="279">
+<![CDATA[]]>
+</Line>
+<Line Number="280">
+<![CDATA[        T_SOPRO.TimerEnable := 0;]]>
+</Line>
+<Line Number="281">
+<![CDATA[        T_SOPRO.Reset := 1;]]>
+</Line>
+<Line Number="282">
+<![CDATA[        TONR(T_SOPRO);]]>
+</Line>
+<Line Number="283">
+<![CDATA[]]>
+</Line>
+<Line Number="284">
+<![CDATA[        Y4 := 0;]]>
+</Line>
+<Line Number="285">
+<![CDATA[        Y5 := 1;]]>
+</Line>
+<Line Number="286">
+<![CDATA[        sequencia := 8;]]>
+</Line>
+<Line Number="287">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="288">
+<![CDATA[]]>
+</Line>
+<Line Number="289">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="290">
+<![CDATA[// 8 - RETIRAR ROTATIVO DA FRENTE DO ELEVADOR]]>
+</Line>
+<Line Number="291">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="292">
+<![CDATA[8:]]>
+</Line>
+<Line Number="293">
+<![CDATA[    Y2 := 0;]]>
+</Line>
+<Line Number="294">
+<![CDATA[    Y3 := 0;]]>
+</Line>
+<Line Number="295">
+<![CDATA[    Y4 := 0;]]>
+</Line>
+<Line Number="296">
+<![CDATA[    Y5 := 1;]]>
+</Line>
+<Line Number="297">
+<![CDATA[]]>
+</Line>
+<Line Number="298">
+<![CDATA[    IF S3 THEN]]>
+</Line>
+<Line Number="299">
+<![CDATA[        sequencia := 9;]]>
+</Line>
+<Line Number="300">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="301">
+<![CDATA[]]>
+</Line>
+<Line Number="302">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="303">
+<![CDATA[// 9 - ESPERAR BRACO SAIR COMPLETAMENTE]]>
+</Line>
+<Line Number="304">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="305">
+<![CDATA[9:]]>
+</Line>
+<Line Number="306">
+<![CDATA[    Y4 := 0;]]>
+</Line>
+<Line Number="307">
+<![CDATA[    Y5 := 1;]]>
+</Line>
+<Line Number="308">
+<![CDATA[]]>
+</Line>
+<Line Number="309">
+<![CDATA[    T_RETORNO.PRE := 1500;]]>
+</Line>
+<Line Number="310">
+<![CDATA[    T_RETORNO.Reset := 0;]]>
+</Line>
+<Line Number="311">
+<![CDATA[    T_RETORNO.TimerEnable := 1;]]>
+</Line>
+<Line Number="312">
+<![CDATA[    TONR(T_RETORNO);]]>
+</Line>
+<Line Number="313">
+<![CDATA[]]>
+</Line>
+<Line Number="314">
+<![CDATA[    IF T_RETORNO.DN THEN]]>
+</Line>
+<Line Number="315">
+<![CDATA[        T_RETORNO.TimerEnable := 0;]]>
+</Line>
+<Line Number="316">
+<![CDATA[        T_RETORNO.Reset := 1;]]>
+</Line>
+<Line Number="317">
+<![CDATA[        TONR(T_RETORNO);]]>
+</Line>
+<Line Number="318">
+<![CDATA[        sequencia := 10;]]>
+</Line>
+<Line Number="319">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="320">
+<![CDATA[]]>
+</Line>
+<Line Number="321">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="322">
+<![CDATA[// 10 - SUBIR PLATAFORMA / ELEVADOR]]>
+</Line>
+<Line Number="323">
+<![CDATA[// TEMPORARIO: SEM UTILIZAR B32]]>
+</Line>
+<Line Number="324">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="325">
+<![CDATA[10:]]>
+</Line>
+<Line Number="326">
+<![CDATA[    Y4 := 0;]]>
+</Line>
+<Line Number="327">
+<![CDATA[    Y5 := 1;]]>
+</Line>
+<Line Number="328">
+<![CDATA[    Y32 := 0;]]>
+</Line>
+<Line Number="329">
+<![CDATA[    Y31 := 1;]]>
+</Line>
+<Line Number="330">
+<![CDATA[]]>
+</Line>
+<Line Number="331">
+<![CDATA[    T_RETORNO.PRE := 3000;]]>
+</Line>
+<Line Number="332">
+<![CDATA[    T_RETORNO.Reset := 0;]]>
+</Line>
+<Line Number="333">
+<![CDATA[    T_RETORNO.TimerEnable := 1;]]>
+</Line>
+<Line Number="334">
+<![CDATA[    TONR(T_RETORNO);]]>
+</Line>
+<Line Number="335">
+<![CDATA[]]>
+</Line>
+<Line Number="336">
+<![CDATA[    IF T_RETORNO.DN THEN]]>
+</Line>
+<Line Number="337">
+<![CDATA[        Y31 := 0;]]>
+</Line>
+<Line Number="338">
+<![CDATA[]]>
+</Line>
+<Line Number="339">
+<![CDATA[        T_RETORNO.TimerEnable := 0;]]>
+</Line>
+<Line Number="340">
+<![CDATA[        T_RETORNO.Reset := 1;]]>
+</Line>
+<Line Number="341">
+<![CDATA[        TONR(T_RETORNO);]]>
+</Line>
+<Line Number="342">
+<![CDATA[]]>
+</Line>
+<Line Number="343">
+<![CDATA[        sequencia := 11;]]>
+</Line>
+<Line Number="344">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="345">
+<![CDATA[]]>
+</Line>
+<Line Number="346">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="347">
+<![CDATA[// 11 - LIGAR COLCHAO DE AR]]>
+</Line>
+<Line Number="348">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="349">
+<![CDATA[11:]]>
+</Line>
+<Line Number="350">
+<![CDATA[    Y31 := 0;]]>
+</Line>
+<Line Number="351">
+<![CDATA[    Y32 := 0;]]>
+</Line>
+<Line Number="352">
+<![CDATA[    Y34 := 1;]]>
+</Line>
+<Line Number="353">
+<![CDATA[    sequencia := 12;]]>
+</Line>
+<Line Number="354">
+<![CDATA[]]>
+</Line>
+<Line Number="355">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="356">
+<![CDATA[// 12 - EMPURRAR PECA PARA A RAMPA]]>
+</Line>
+<Line Number="357">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="358">
+<![CDATA[12:]]>
+</Line>
+<Line Number="359">
+<![CDATA[    Y34 := 1;]]>
+</Line>
+<Line Number="360">
+<![CDATA[    Y33 := 1;]]>
+</Line>
+<Line Number="361">
+<![CDATA[]]>
+</Line>
+<Line Number="362">
+<![CDATA[    IF B34 THEN]]>
+</Line>
+<Line Number="363">
+<![CDATA[        Y33 := 0;]]>
+</Line>
+<Line Number="364">
+<![CDATA[        sequencia := 13;]]>
+</Line>
+<Line Number="365">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="366">
+<![CDATA[]]>
+</Line>
+<Line Number="367">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="368">
+<![CDATA[// 13 - ESPERAR EXPULSOR RECUAR]]>
+</Line>
+<Line Number="369">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="370">
+<![CDATA[13:]]>
+</Line>
+<Line Number="371">
+<![CDATA[    Y33 := 0;]]>
+</Line>
+<Line Number="372">
+<![CDATA[    Y34 := 1;]]>
+</Line>
+<Line Number="373">
+<![CDATA[]]>
+</Line>
+<Line Number="374">
+<![CDATA[    IF B33 THEN]]>
+</Line>
+<Line Number="375">
+<![CDATA[        sequencia := 14;]]>
+</Line>
+<Line Number="376">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="377">
+<![CDATA[]]>
+</Line>
+<Line Number="378">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="379">
+<![CDATA[// 14 - DESCER PLATAFORMA / ELEVADOR]]>
+</Line>
+<Line Number="380">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="381">
+<![CDATA[14:]]>
+</Line>
+<Line Number="382">
+<![CDATA[    Y31 := 0;]]>
+</Line>
+<Line Number="383">
+<![CDATA[    Y32 := 1;]]>
+</Line>
+<Line Number="384">
+<![CDATA[    Y33 := 0;]]>
+</Line>
+<Line Number="385">
+<![CDATA[    Y34 := 1;]]>
+</Line>
+<Line Number="386">
+<![CDATA[]]>
+</Line>
+<Line Number="387">
+<![CDATA[    IF B31 THEN]]>
+</Line>
+<Line Number="388">
+<![CDATA[        Y32 := 0;]]>
+</Line>
+<Line Number="389">
+<![CDATA[        Y34 := 0;]]>
+</Line>
+<Line Number="390">
+<![CDATA[        sequencia := 15;]]>
+</Line>
+<Line Number="391">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="392">
+<![CDATA[]]>
+</Line>
+<Line Number="393">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="394">
+<![CDATA[// 15 - AGUARDAR PECA CHEGAR NA MESA GIRATORIA]]>
+</Line>
+<Line Number="395">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="396">
+<![CDATA[15:]]>
+</Line>
+<Line Number="397">
+<![CDATA[    Y1 := 0;]]>
+</Line>
+<Line Number="398">
+<![CDATA[    Y2 := 0;]]>
+</Line>
+<Line Number="399">
+<![CDATA[    Y3 := 0;]]>
+</Line>
+<Line Number="400">
+<![CDATA[    Y4 := 0;]]>
+</Line>
+<Line Number="401">
+<![CDATA[    Y5 := 1;]]>
+</Line>
+<Line Number="402">
+<![CDATA[]]>
+</Line>
+<Line Number="403">
+<![CDATA[    Y31 := 0;]]>
+</Line>
+<Line Number="404">
+<![CDATA[    Y32 := 0;]]>
+</Line>
+<Line Number="405">
+<![CDATA[    Y33 := 0;]]>
+</Line>
+<Line Number="406">
+<![CDATA[    Y34 := 0;]]>
+</Line>
+<Line Number="407">
+<![CDATA[]]>
+</Line>
+<Line Number="408">
+<![CDATA[    PARTIDA_S := 1;]]>
+</Line>
+<Line Number="409">
+<![CDATA[    E3_PRONTO := 1;]]>
+</Line>
+<Line Number="410">
+<![CDATA[]]>
+</Line>
+<Line Number="411">
+<![CDATA[    IF E3_B20 THEN]]>
+</Line>
+<Line Number="412">
+<![CDATA[        PARTIDA_S := 0;]]>
+</Line>
+<Line Number="413">
+<![CDATA[        E3_PRONTO := 0;]]>
+</Line>
+<Line Number="414">
+<![CDATA[        sequencia := 16;]]>
+</Line>
+<Line Number="415">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="416">
+<![CDATA[]]>
+</Line>
+<Line Number="417">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="418">
+<![CDATA[// 16 - INICIAR PRIMEIRO GIRO DA MESA]]>
+</Line>
+<Line Number="419">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="420">
+<![CDATA[16:]]>
+</Line>
+<Line Number="421">
+<![CDATA[    E3_PRONTO := 0;]]>
+</Line>
+<Line Number="422">
+<![CDATA[    E3_Y35 := 1;]]>
+</Line>
+<Line Number="423">
+<![CDATA[]]>
+</Line>
+<Line Number="424">
+<![CDATA[    IF NOT E3_B27 THEN]]>
+</Line>
+<Line Number="425">
+<![CDATA[        sequencia := 17;]]>
+</Line>
+<Line Number="426">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="427">
+<![CDATA[]]>
+</Line>
+<Line Number="428">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="429">
+<![CDATA[// 17 - ESPERAR PROXIMA POSICAO DA MESA]]>
+</Line>
+<Line Number="430">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="431">
+<![CDATA[17:]]>
+</Line>
+<Line Number="432">
+<![CDATA[    E3_Y35 := 1;]]>
+</Line>
+<Line Number="433">
+<![CDATA[]]>
+</Line>
+<Line Number="434">
+<![CDATA[    IF E3_B27 THEN]]>
+</Line>
+<Line Number="435">
+<![CDATA[        E3_Y35 := 0;]]>
+</Line>
+<Line Number="436">
+<![CDATA[        sequencia := 18;]]>
+</Line>
+<Line Number="437">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="438">
+<![CDATA[]]>
+</Line>
+<Line Number="439">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="440">
+<![CDATA[// 18 - DESCER FURADEIRA]]>
+</Line>
+<Line Number="441">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="442">
+<![CDATA[18:]]>
+</Line>
+<Line Number="443">
+<![CDATA[    E3_Y35 := 0;]]>
+</Line>
+<Line Number="444">
+<![CDATA[    E3_Y34 := 0;]]>
+</Line>
+<Line Number="445">
+<![CDATA[    E3_M30 := 1;]]>
+</Line>
+<Line Number="446">
+<![CDATA[    E3_Y32 := 0;]]>
+</Line>
+<Line Number="447">
+<![CDATA[    E3_Y31 := 1;]]>
+</Line>
+<Line Number="448">
+<![CDATA[]]>
+</Line>
+<Line Number="449">
+<![CDATA[    IF E3_B22 THEN]]>
+</Line>
+<Line Number="450">
+<![CDATA[        sequencia := 19;]]>
+</Line>
+<Line Number="451">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="452">
+<![CDATA[]]>
+</Line>
+<Line Number="453">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="454">
+<![CDATA[// 19 - SUBIR FURADEIRA]]>
+</Line>
+<Line Number="455">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="456">
+<![CDATA[19:]]>
+</Line>
+<Line Number="457">
+<![CDATA[    E3_M30 := 1;]]>
+</Line>
+<Line Number="458">
+<![CDATA[    E3_Y31 := 0;]]>
+</Line>
+<Line Number="459">
+<![CDATA[    E3_Y32 := 1;]]>
+</Line>
+<Line Number="460">
+<![CDATA[]]>
+</Line>
+<Line Number="461">
+<![CDATA[    IF E3_B21 THEN]]>
+</Line>
+<Line Number="462">
+<![CDATA[        E3_Y32 := 0;]]>
+</Line>
+<Line Number="463">
+<![CDATA[        E3_M30 := 0;]]>
+</Line>
+<Line Number="464">
+<![CDATA[        sequencia := 20;]]>
+</Line>
+<Line Number="465">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="466">
+<![CDATA[]]>
+</Line>
+<Line Number="467">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="468">
+<![CDATA[// 20 - FURADEIRA FINALIZADA]]>
+</Line>
+<Line Number="469">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="470">
+<![CDATA[20:]]>
+</Line>
+<Line Number="471">
+<![CDATA[    E3_M30 := 0;]]>
+</Line>
+<Line Number="472">
+<![CDATA[    E3_Y31 := 0;]]>
+</Line>
+<Line Number="473">
+<![CDATA[    E3_Y32 := 0;]]>
+</Line>
+<Line Number="474">
+<![CDATA[    E3_Y34 := 0;]]>
+</Line>
+<Line Number="475">
+<![CDATA[    sequencia := 22;]]>
+</Line>
+<Line Number="476">
+<![CDATA[]]>
+</Line>
+<Line Number="477">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="478">
+<![CDATA[// 22 - INICIAR SEGUNDO GIRO DA MESA]]>
+</Line>
+<Line Number="479">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="480">
+<![CDATA[22:]]>
+</Line>
+<Line Number="481">
+<![CDATA[    E3_Y35 := 1;]]>
+</Line>
+<Line Number="482">
+<![CDATA[]]>
+</Line>
+<Line Number="483">
+<![CDATA[    IF NOT E3_B27 THEN]]>
+</Line>
+<Line Number="484">
+<![CDATA[        sequencia := 23;]]>
+</Line>
+<Line Number="485">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="486">
+<![CDATA[]]>
+</Line>
+<Line Number="487">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="488">
+<![CDATA[// 23 - ESPERAR SEGUNDA POSICAO]]>
+</Line>
+<Line Number="489">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="490">
+<![CDATA[23:]]>
+</Line>
+<Line Number="491">
+<![CDATA[    E3_Y35 := 1;]]>
+</Line>
+<Line Number="492">
+<![CDATA[]]>
+</Line>
+<Line Number="493">
+<![CDATA[    IF E3_B27 THEN]]>
+</Line>
+<Line Number="494">
+<![CDATA[        E3_Y35 := 0;]]>
+</Line>
+<Line Number="495">
+<![CDATA[        sequencia := 24;]]>
+</Line>
+<Line Number="496">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="497">
+<![CDATA[]]>
+</Line>
+<Line Number="498">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="499">
+<![CDATA[// 24 - DESCER VERIFICADOR DE FURO]]>
+</Line>
+<Line Number="500">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="501">
+<![CDATA[24:]]>
+</Line>
+<Line Number="502">
+<![CDATA[    E3_Y35 := 0;]]>
+</Line>
+<Line Number="503">
+<![CDATA[    E3_Y33 := 1;]]>
+</Line>
+<Line Number="504">
+<![CDATA[]]>
+</Line>
+<Line Number="505">
+<![CDATA[    IF E3_B24 THEN]]>
+</Line>
+<Line Number="506">
+<![CDATA[        sequencia := 25;]]>
+</Line>
+<Line Number="507">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="508">
+<![CDATA[]]>
+</Line>
+<Line Number="509">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="510">
+<![CDATA[// 25 - SUBIR VERIFICADOR]]>
+</Line>
+<Line Number="511">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="512">
+<![CDATA[25:]]>
+</Line>
+<Line Number="513">
+<![CDATA[    E3_Y33 := 0;]]>
+</Line>
+<Line Number="514">
+<![CDATA[]]>
+</Line>
+<Line Number="515">
+<![CDATA[    IF E3_B23 THEN]]>
+</Line>
+<Line Number="516">
+<![CDATA[        sequencia := 26;]]>
+</Line>
+<Line Number="517">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="518">
+<![CDATA[]]>
+</Line>
+<Line Number="519">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="520">
+<![CDATA[// 26 - INICIAR TERCEIRO GIRO DA MESA]]>
+</Line>
+<Line Number="521">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="522">
+<![CDATA[26:]]>
+</Line>
+<Line Number="523">
+<![CDATA[    E3_Y35 := 1;]]>
+</Line>
+<Line Number="524">
+<![CDATA[]]>
+</Line>
+<Line Number="525">
+<![CDATA[    IF NOT E3_B27 THEN]]>
+</Line>
+<Line Number="526">
+<![CDATA[        sequencia := 27;]]>
+</Line>
+<Line Number="527">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="528">
+<![CDATA[]]>
+</Line>
+<Line Number="529">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="530">
+<![CDATA[// 27 - ESPERAR TERCEIRA POSICAO]]>
+</Line>
+<Line Number="531">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="532">
+<![CDATA[27:]]>
+</Line>
+<Line Number="533">
+<![CDATA[    E3_Y35 := 1;]]>
+</Line>
+<Line Number="534">
+<![CDATA[]]>
+</Line>
+<Line Number="535">
+<![CDATA[    IF E3_B27 THEN]]>
+</Line>
+<Line Number="536">
+<![CDATA[        E3_Y35 := 0;]]>
+</Line>
+<Line Number="537">
+<![CDATA[        sequencia := 28;]]>
+</Line>
+<Line Number="538">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="539">
+<![CDATA[]]>
+</Line>
+<Line Number="540">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="541">
+<![CDATA[// 28 - LEVAR VENTOSA ATE A PECA]]>
+</Line>
+<Line Number="542">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="543">
+<![CDATA[28:]]>
+</Line>
+<Line Number="544">
+<![CDATA[    E3_Y35 := 0;]]>
+</Line>
+<Line Number="545">
+<![CDATA[    E3_Y36 := 0;]]>
+</Line>
+<Line Number="546">
+<![CDATA[    E3_Y37 := 1;]]>
+</Line>
+<Line Number="547">
+<![CDATA[]]>
+</Line>
+<Line Number="548">
+<![CDATA[    T_E3_MOVER.PRE := 1500;]]>
+</Line>
+<Line Number="549">
+<![CDATA[    T_E3_MOVER.Reset := 0;]]>
+</Line>
+<Line Number="550">
+<![CDATA[    T_E3_MOVER.TimerEnable := 1;]]>
+</Line>
+<Line Number="551">
+<![CDATA[    TONR(T_E3_MOVER);]]>
+</Line>
+<Line Number="552">
+<![CDATA[]]>
+</Line>
+<Line Number="553">
+<![CDATA[    IF T_E3_MOVER.DN THEN]]>
+</Line>
+<Line Number="554">
+<![CDATA[        T_E3_MOVER.TimerEnable := 0;]]>
+</Line>
+<Line Number="555">
+<![CDATA[        T_E3_MOVER.Reset := 1;]]>
+</Line>
+<Line Number="556">
+<![CDATA[        TONR(T_E3_MOVER);]]>
+</Line>
+<Line Number="557">
+<![CDATA[        sequencia := 29;]]>
+</Line>
+<Line Number="558">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="559">
+<![CDATA[]]>
+</Line>
+<Line Number="560">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="561">
+<![CDATA[// 29 - LIGAR VACUO E PEGAR PECA]]>
+</Line>
+<Line Number="562">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="563">
+<![CDATA[29:]]>
+</Line>
+<Line Number="564">
+<![CDATA[    E3_Y37 := 1;]]>
+</Line>
+<Line Number="565">
+<![CDATA[    E3_Y36 := 1;]]>
+</Line>
+<Line Number="566">
+<![CDATA[]]>
+</Line>
+<Line Number="567">
+<![CDATA[    T_E3_PEGAR.PRE := 2000;   // tempo de vacuo para pegar a peca (era 500)]]>
+</Line>
+<Line Number="568">
+<![CDATA[    T_E3_PEGAR.Reset := 0;]]>
+</Line>
+<Line Number="569">
+<![CDATA[    T_E3_PEGAR.TimerEnable := 1;]]>
+</Line>
+<Line Number="570">
+<![CDATA[    TONR(T_E3_PEGAR);]]>
+</Line>
+<Line Number="571">
+<![CDATA[]]>
+</Line>
+<Line Number="572">
+<![CDATA[    IF T_E3_PEGAR.DN THEN]]>
+</Line>
+<Line Number="573">
+<![CDATA[        T_E3_PEGAR.TimerEnable := 0;]]>
+</Line>
+<Line Number="574">
+<![CDATA[        T_E3_PEGAR.Reset := 1;]]>
+</Line>
+<Line Number="575">
+<![CDATA[        TONR(T_E3_PEGAR);]]>
+</Line>
+<Line Number="576">
+<![CDATA[        sequencia := 30;]]>
+</Line>
+<Line Number="577">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="578">
+<![CDATA[]]>
+</Line>
+<Line Number="579">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="580">
+<![CDATA[// 30 - LEVAR PECA PARA A ESTEIRA]]>
+</Line>
+<Line Number="581">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="582">
+<![CDATA[30:]]>
+</Line>
+<Line Number="583">
+<![CDATA[    E3_Y36 := 1;]]>
+</Line>
+<Line Number="584">
+<![CDATA[    E3_Y37 := 0;]]>
+</Line>
+<Line Number="585">
+<![CDATA[]]>
+</Line>
+<Line Number="586">
+<![CDATA[    T_E3_MOVER.PRE := 1500;]]>
+</Line>
+<Line Number="587">
+<![CDATA[    T_E3_MOVER.Reset := 0;]]>
+</Line>
+<Line Number="588">
+<![CDATA[    T_E3_MOVER.TimerEnable := 1;]]>
+</Line>
+<Line Number="589">
+<![CDATA[    TONR(T_E3_MOVER);]]>
+</Line>
+<Line Number="590">
+<![CDATA[]]>
+</Line>
+<Line Number="591">
+<![CDATA[    IF T_E3_MOVER.DN THEN]]>
+</Line>
+<Line Number="592">
+<![CDATA[        T_E3_MOVER.TimerEnable := 0;]]>
+</Line>
+<Line Number="593">
+<![CDATA[        T_E3_MOVER.Reset := 1;]]>
+</Line>
+<Line Number="594">
+<![CDATA[        TONR(T_E3_MOVER);]]>
+</Line>
+<Line Number="595">
+<![CDATA[        sequencia := 31;]]>
+</Line>
+<Line Number="596">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="597">
+<![CDATA[]]>
+</Line>
+<Line Number="598">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="599">
+<![CDATA[// 31 - SOLTAR PECA NA ESTEIRA]]>
+</Line>
+<Line Number="600">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="601">
+<![CDATA[31:]]>
+</Line>
+<Line Number="602">
+<![CDATA[    E3_Y37 := 0;]]>
+</Line>
+<Line Number="603">
+<![CDATA[    E3_Y36 := 0;]]>
+</Line>
+<Line Number="604">
+<![CDATA[]]>
+</Line>
+<Line Number="605">
+<![CDATA[    T_E3_SOLTAR.PRE := 500;]]>
+</Line>
+<Line Number="606">
+<![CDATA[    T_E3_SOLTAR.Reset := 0;]]>
+</Line>
+<Line Number="607">
+<![CDATA[    T_E3_SOLTAR.TimerEnable := 1;]]>
+</Line>
+<Line Number="608">
+<![CDATA[    TONR(T_E3_SOLTAR);]]>
+</Line>
+<Line Number="609">
+<![CDATA[]]>
+</Line>
+<Line Number="610">
+<![CDATA[    IF T_E3_SOLTAR.DN THEN]]>
+</Line>
+<Line Number="611">
+<![CDATA[        T_E3_SOLTAR.TimerEnable := 0;]]>
+</Line>
+<Line Number="612">
+<![CDATA[        T_E3_SOLTAR.Reset := 1;]]>
+</Line>
+<Line Number="613">
+<![CDATA[        TONR(T_E3_SOLTAR);]]>
+</Line>
+<Line Number="614">
+<![CDATA[        sequencia := 32;]]>
+</Line>
+<Line Number="615">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="616">
+<![CDATA[]]>
+</Line>
+<Line Number="617">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="618">
+<![CDATA[// 32 - FINALIZAR ESTACAO 3 / INICIAR ESTACAO 4]]>
+</Line>
+<Line Number="619">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="620">
+<![CDATA[32:]]>
+</Line>
+<Line Number="621">
+<![CDATA[    E3_M30 := 0;]]>
+</Line>
+<Line Number="622">
+<![CDATA[    E3_Y31 := 0;]]>
+</Line>
+<Line Number="623">
+<![CDATA[    E3_Y32 := 0;]]>
+</Line>
+<Line Number="624">
+<![CDATA[    E3_Y33 := 0;]]>
+</Line>
+<Line Number="625">
+<![CDATA[    E3_Y34 := 0;]]>
+</Line>
+<Line Number="626">
+<![CDATA[    E3_Y35 := 0;]]>
+</Line>
+<Line Number="627">
+<![CDATA[    E3_Y36 := 0;]]>
+</Line>
+<Line Number="628">
+<![CDATA[    E3_Y37 := 0;]]>
+</Line>
+<Line Number="629">
+<![CDATA[]]>
+</Line>
+<Line Number="630">
+<![CDATA[    E3_PRONTO := 1;]]>
+</Line>
+<Line Number="631">
+<![CDATA[    PARTIDA_S := 0;]]>
+</Line>
+<Line Number="632">
+<![CDATA[]]>
+</Line>
+<Line Number="633">
+<![CDATA[    E4_Y41 := 0;]]>
+</Line>
+<Line Number="634">
+<![CDATA[    E4_Y42 := 0;]]>
+</Line>
+<Line Number="635">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="636">
+<![CDATA[    E4_M_DIR := 0;]]>
+</Line>
+<Line Number="637">
+<![CDATA[]]>
+</Line>
+<Line Number="638">
+<![CDATA[    sequencia := 33;]]>
+</Line>
+<Line Number="639">
+<![CDATA[]]>
+</Line>
+<Line Number="640">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="641">
+<![CDATA[// 33 - E4: POSICIONAR VENTOSA NA ENTRADA]]>
+</Line>
+<Line Number="642">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="643">
+<![CDATA[33:]]>
+</Line>
+<Line Number="644">
+<![CDATA[    E4_Y41 := 0;]]>
+</Line>
+<Line Number="645">
+<![CDATA[    E4_Y42 := 0;]]>
+</Line>
+<Line Number="646">
+<![CDATA[]]>
+</Line>
+<Line Number="647">
+<![CDATA[    // Direcao para entrada da peca]]>
+</Line>
+<Line Number="648">
+<![CDATA[    E4_M_DIR := 0;]]>
+</Line>
+<Line Number="649">
+<![CDATA[]]>
+</Line>
+<Line Number="650">
+<![CDATA[    IF NOT E4_S35 THEN]]>
+</Line>
+<Line Number="651">
+<![CDATA[        E4_M_LIGA := 1;]]>
+</Line>
+<Line Number="652">
+<![CDATA[    ELSE]]>
+</Line>
+<Line Number="653">
+<![CDATA[        E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="654">
+<![CDATA[        sequencia := 34;]]>
+</Line>
+<Line Number="655">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="656">
+<![CDATA[]]>
+</Line>
+<Line Number="657">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="658">
+<![CDATA[// 34 - E4: DESCER VENTOSA SOBRE A PECA]]>
+</Line>
+<Line Number="659">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="660">
+<![CDATA[34:]]>
+</Line>
+<Line Number="661">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="662">
+<![CDATA[    E4_M_DIR := 0;]]>
+</Line>
+<Line Number="663">
+<![CDATA[    E4_Y42 := 0;]]>
+</Line>
+<Line Number="664">
+<![CDATA[]]>
+</Line>
+<Line Number="665">
+<![CDATA[    // Desce]]>
+</Line>
+<Line Number="666">
+<![CDATA[    E4_Y41 := 1;]]>
+</Line>
+<Line Number="667">
+<![CDATA[]]>
+</Line>
+<Line Number="668">
+<![CDATA[    IF E4_B34 THEN]]>
+</Line>
+<Line Number="669">
+<![CDATA[        sequencia := 35;]]>
+</Line>
+<Line Number="670">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="671">
+<![CDATA[]]>
+</Line>
+<Line Number="672">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="673">
+<![CDATA[// 35 - E4: LIGAR VACUO E PEGAR A PECA]]>
+</Line>
+<Line Number="674">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="675">
+<![CDATA[35:]]>
+</Line>
+<Line Number="676">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="677">
+<![CDATA[    E4_M_DIR := 0;]]>
+</Line>
+<Line Number="678">
+<![CDATA[]]>
+</Line>
+<Line Number="679">
+<![CDATA[    // Mantem embaixo e liga vacuo]]>
+</Line>
+<Line Number="680">
+<![CDATA[    E4_Y41 := 1;]]>
+</Line>
+<Line Number="681">
+<![CDATA[    E4_Y42 := 1;]]>
+</Line>
+<Line Number="682">
+<![CDATA[]]>
+</Line>
+<Line Number="683">
+<![CDATA[    T_E4_VACUO.PRE := 700;]]>
+</Line>
+<Line Number="684">
+<![CDATA[    T_E4_VACUO.Reset := 0;]]>
+</Line>
+<Line Number="685">
+<![CDATA[    T_E4_VACUO.TimerEnable := 1;]]>
+</Line>
+<Line Number="686">
+<![CDATA[    TONR(T_E4_VACUO);]]>
+</Line>
+<Line Number="687">
+<![CDATA[]]>
+</Line>
+<Line Number="688">
+<![CDATA[    IF T_E4_VACUO.DN THEN]]>
+</Line>
+<Line Number="689">
+<![CDATA[        T_E4_VACUO.TimerEnable := 0;]]>
+</Line>
+<Line Number="690">
+<![CDATA[        T_E4_VACUO.Reset := 1;]]>
+</Line>
+<Line Number="691">
+<![CDATA[        TONR(T_E4_VACUO);]]>
+</Line>
+<Line Number="692">
+<![CDATA[        sequencia := 36;]]>
+</Line>
+<Line Number="693">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="694">
+<![CDATA[]]>
+</Line>
+<Line Number="695">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="696">
+<![CDATA[// 36 - E4: SUBIR VENTOSA COM A PECA]]>
+</Line>
+<Line Number="697">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="698">
+<![CDATA[36:]]>
+</Line>
+<Line Number="699">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="700">
+<![CDATA[    E4_M_DIR := 0;]]>
+</Line>
+<Line Number="701">
+<![CDATA[]]>
+</Line>
+<Line Number="702">
+<![CDATA[    // Continua segurando, retira descida]]>
+</Line>
+<Line Number="703">
+<![CDATA[    E4_Y42 := 1;]]>
+</Line>
+<Line Number="704">
+<![CDATA[    E4_Y41 := 0;]]>
+</Line>
+<Line Number="705">
+<![CDATA[]]>
+</Line>
+<Line Number="706">
+<![CDATA[    IF E4_B33 THEN]]>
+</Line>
+<Line Number="707">
+<![CDATA[        sequencia := 37;]]>
+</Line>
+<Line Number="708">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="709">
+<![CDATA[]]>
+</Line>
+<Line Number="710">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="711">
+<![CDATA[// 37 - E4: MOVER PECA ATE RAMPA 3]]>
+</Line>
+<Line Number="712">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="713">
+<![CDATA[37:]]>
+</Line>
+<Line Number="714">
+<![CDATA[    E4_Y41 := 0;]]>
+</Line>
+<Line Number="715">
+<![CDATA[    E4_Y42 := 1;]]>
+</Line>
+<Line Number="716">
+<![CDATA[]]>
+</Line>
+<Line Number="717">
+<![CDATA[    // Direcao das rampas]]>
+</Line>
+<Line Number="718">
+<![CDATA[    E4_M_DIR := 1;]]>
+</Line>
+<Line Number="719">
+<![CDATA[]]>
+</Line>
+<Line Number="720">
+<![CDATA[    IF NOT E4_S36 THEN]]>
+</Line>
+<Line Number="721">
+<![CDATA[        E4_M_LIGA := 1;]]>
+</Line>
+<Line Number="722">
+<![CDATA[    ELSE]]>
+</Line>
+<Line Number="723">
+<![CDATA[        E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="724">
+<![CDATA[        sequencia := 38;]]>
+</Line>
+<Line Number="725">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="726">
+<![CDATA[]]>
+</Line>
+<Line Number="727">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="728">
+<![CDATA[// 38 - E4: DESCER PECA NA RAMPA 3]]>
+</Line>
+<Line Number="729">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="730">
+<![CDATA[38:]]>
+</Line>
+<Line Number="731">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="732">
+<![CDATA[    E4_M_DIR := 1;]]>
+</Line>
+<Line Number="733">
+<![CDATA[]]>
+</Line>
+<Line Number="734">
+<![CDATA[    // Continua segurando e desce]]>
+</Line>
+<Line Number="735">
+<![CDATA[    E4_Y42 := 1;]]>
+</Line>
+<Line Number="736">
+<![CDATA[    E4_Y41 := 1;]]>
+</Line>
+<Line Number="737">
+<![CDATA[]]>
+</Line>
+<Line Number="738">
+<![CDATA[    IF E4_B34 THEN]]>
+</Line>
+<Line Number="739">
+<![CDATA[        sequencia := 39;]]>
+</Line>
+<Line Number="740">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="741">
+<![CDATA[]]>
+</Line>
+<Line Number="742">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="743">
+<![CDATA[// 39 - E4: SOLTAR PECA]]>
+</Line>
+<Line Number="744">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="745">
+<![CDATA[39:]]>
+</Line>
+<Line Number="746">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="747">
+<![CDATA[    E4_M_DIR := 1;]]>
+</Line>
+<Line Number="748">
+<![CDATA[]]>
+</Line>
+<Line Number="749">
+<![CDATA[    // Mantem embaixo e desliga vacuo]]>
+</Line>
+<Line Number="750">
+<![CDATA[    E4_Y41 := 1;]]>
+</Line>
+<Line Number="751">
+<![CDATA[    E4_Y42 := 0;]]>
+</Line>
+<Line Number="752">
+<![CDATA[]]>
+</Line>
+<Line Number="753">
+<![CDATA[    T_E4_VACUO.PRE := 500;]]>
+</Line>
+<Line Number="754">
+<![CDATA[    T_E4_VACUO.Reset := 0;]]>
+</Line>
+<Line Number="755">
+<![CDATA[    T_E4_VACUO.TimerEnable := 1;]]>
+</Line>
+<Line Number="756">
+<![CDATA[    TONR(T_E4_VACUO);]]>
+</Line>
+<Line Number="757">
+<![CDATA[]]>
+</Line>
+<Line Number="758">
+<![CDATA[    IF T_E4_VACUO.DN THEN]]>
+</Line>
+<Line Number="759">
+<![CDATA[        T_E4_VACUO.TimerEnable := 0;]]>
+</Line>
+<Line Number="760">
+<![CDATA[        T_E4_VACUO.Reset := 1;]]>
+</Line>
+<Line Number="761">
+<![CDATA[        TONR(T_E4_VACUO);]]>
+</Line>
+<Line Number="762">
+<![CDATA[        sequencia := 40;]]>
+</Line>
+<Line Number="763">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="764">
+<![CDATA[]]>
+</Line>
+<Line Number="765">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="766">
+<![CDATA[// 40 - E4: SUBIR VENTOSA APOS SOLTAR]]>
+</Line>
+<Line Number="767">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="768">
+<![CDATA[40:]]>
+</Line>
+<Line Number="769">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="770">
+<![CDATA[    E4_M_DIR := 1;]]>
+</Line>
+<Line Number="771">
+<![CDATA[    E4_Y42 := 0;]]>
+</Line>
+<Line Number="772">
+<![CDATA[]]>
+</Line>
+<Line Number="773">
+<![CDATA[    // Sobe]]>
+</Line>
+<Line Number="774">
+<![CDATA[    E4_Y41 := 0;]]>
+</Line>
+<Line Number="775">
+<![CDATA[]]>
+</Line>
+<Line Number="776">
+<![CDATA[    IF E4_B33 THEN]]>
+</Line>
+<Line Number="777">
+<![CDATA[        sequencia := 41;]]>
+</Line>
+<Line Number="778">
+<![CDATA[    END_IF;]]>
+</Line>
+<Line Number="779">
+<![CDATA[]]>
+</Line>
+<Line Number="780">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="781">
+<![CDATA[// 41 - E4: FINAL DO PROCESSO COMPLETO]]>
+</Line>
+<Line Number="782">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="783">
+<![CDATA[41:]]>
+</Line>
+<Line Number="784">
+<![CDATA[    E4_Y41 := 0;]]>
+</Line>
+<Line Number="785">
+<![CDATA[    E4_Y42 := 0;]]>
+</Line>
+<Line Number="786">
+<![CDATA[    E4_M_LIGA := 0;]]>
+</Line>
+<Line Number="787">
+<![CDATA[    E4_M_DIR := 0;]]>
+</Line>
+<Line Number="788">
+<![CDATA[]]>
+</Line>
+<Line Number="789">
+<![CDATA[    T_E4_VACUO.TimerEnable := 0;]]>
+</Line>
+<Line Number="790">
+<![CDATA[    T_E4_VACUO.Reset := 1;]]>
+</Line>
+<Line Number="791">
+<![CDATA[    TONR(T_E4_VACUO);]]>
+</Line>
+<Line Number="792">
+<![CDATA[]]>
+</Line>
+<Line Number="793">
+<![CDATA[    // Peca concluida]]>
+</Line>
+<Line Number="794">
+<![CDATA[    PECAS_PRODUZIDAS := PECAS_PRODUZIDAS + 1;]]>
+</Line>
+<Line Number="795">
+<![CDATA[]]>
+</Line>
+<Line Number="796">
+<![CDATA[    sequencia := 0;]]>
+</Line>
+<Line Number="797">
+<![CDATA[]]>
+</Line>
+<Line Number="798">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="799">
+<![CDATA[// PROTECAO - QUALQUER VALOR INVALIDO VOLTA PARA 0]]>
+</Line>
+<Line Number="800">
+<![CDATA[// ==========================================================]]>
+</Line>
+<Line Number="801">
+<![CDATA[ELSE]]>
+</Line>
+<Line Number="802">
+<![CDATA[]]>
+</Line>
+<Line Number="803">
+<![CDATA[    sequencia := 0;]]>
+</Line>
+<Line Number="804">
+<![CDATA[]]>
+</Line>
+<Line Number="805">
+<![CDATA[END_CASE;]]>
+</Line>
+<Line Number="806">
+<![CDATA[]]>
+</Line>
+<Line Number="807">
+<![CDATA[END_IF;   // fim do IF HMI_PAUSADO]]>
+</Line>
+</STContent>
+</Routine>
+</Routines>
+</Program>
+</Programs>
+<Tasks>
+<Task Name="MainTask" Type="CONTINUOUS" Priority="10" Watchdog="500" DisableUpdateOutputs="false" InhibitTask="false">
+<ScheduledPrograms>
+<ScheduledProgram Name="MainProgram"/>
+</ScheduledPrograms>
+</Task>
+</Tasks>
+<CommPorts>
+<SerialPort Channel="0" BaudRate="19200" Parity="No Parity" DataBits="8 Bits of Data" StopBits="1 Stop Bit" ComDriverId="DF1" RTSOffDelay="0" RTSSendDelay="0" ControlLine="No Handshake" RemoteModeChangeFlag="false" ModeChangeAttentionChar="27"
+ SystemModeCharacter="83" UserModeCharacter="85" DCDWaitDelay="0">
+<ASCII XONXOFFEnable="false" DeleteMode="0" EchoMode="0" TerminationChars="65293" AppendChars="2573" BufferSize="82"/>
+<DF1 DuplicateDetection="true" ErrorDetection="BCC Error" EmbeddedResponseEnable="Autodetect" DF1Mode="Pt to Pt" ACKTimeout="50" NAKReceiveLimit="3" ENQTransmitLimit="3" TransmitRetries="3" StationAddress="0" ReplyMessageWait="5" PollingMode="Message Based (slave can initiate messages)"
+ MasterMessageTransmit="Between station polls" NormalPollNodeFile="&lt;NA&gt;" NormalPollGroupSize="0" PriorityPollNodeFile="&lt;NA&gt;" ActiveStationFile="&lt;NA&gt;" SlavePollTimeout="3000" EOTSuppression="0" MaxStationAddress="31" TokenHoldFactor="1" EnableStoreFwd="false" StoreFwdFile="&lt;NA&gt;"
+/>
+</SerialPort>
+</CommPorts>
+<CST MasterID="0"/>
+<WallClockTime LocalTimeAdjustment="0" TimeZone="0"/>
+<Trends/>
+<TimeSynchronize Priority1="128" Priority2="128" PTPEnable="false"/>
+</Controller>
+</RSLogix5000Content>

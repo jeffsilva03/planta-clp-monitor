@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+pecas_produzidas.csv
+app/pylogix/
+pylogix-master/
+*.ACD
+*.Sem
+*.Wrk
